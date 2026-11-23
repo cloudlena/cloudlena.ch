@@ -8,6 +8,14 @@
     <language>en</language>
     <lastBuildDate>Sun, 01 Nov 2026 00:00:00 GMT</lastBuildDate>
     <item>
+      <title>A Practical Guide to Fast and Private LLMs</title>
+      <link>https://www.agenticdays.com/session/1243898-a-practical-guide-to-fast-and-private-llms</link>
+      <guid isPermaLink="true">https://www.agenticdays.com/session/1243898-a-practical-guide-to-fast-and-private-llms</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Conference talk</category>
+      <description>A whirlwind tour of rolling your own AI - practical tips and tools for hobbyists and teams who want to run their own LLMs in a private and sustainable setup. Covers choosing the right model architecture, optimizing it, picking hardware, and putting together a software stack with tools like llama.cpp, Ollama and vLLM. (Agentic Engineering Days 2026 · Zurich)</description>
+    </item>
+    <item>
       <title>A Practical Guide to Fast and Sustainable LLMs</title>
       <link>https://dinacon.ch/home/programm</link>
       <guid isPermaLink="true">https://dinacon.ch/home/programm</guid>
