@@ -8,27 +8,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Lena Fuhrimann - Cloud engineer, founder of bespinian, and public speaker on cloud-native, DevOps, and Kubernetes topics."
+      content="Lena Fuhrimann - Bern-based cloud engineer, founder of bespinian, and conference speaker on private LLMs, digital sovereignty, Kubernetes and platform engineering."
     />
-    <link rel="canonical" href="https://cloudlena.ch" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="canonical" href="https://cloudlena.ch/" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link
       rel="alternate"
       type="application/rss+xml"
       title="Lena Fuhrimann - Talks, Podcasts &amp; Writing"
       href="/feed.xml"
     />
-    <title>Lena Fuhrimann - Cloud Engineer &amp; Speaker</title>
+    <title>Lena Fuhrimann - Speaker on Private LLMs &amp; Kubernetes</title>
     <meta property="og:type" content="profile" />
     <meta
       property="og:title"
-      content="Lena Fuhrimann - Cloud Engineer &amp; Speaker"
+      content="Lena Fuhrimann - Speaker on Private LLMs &amp; Kubernetes"
     />
     <meta
       property="og:description"
-      content="Lena Fuhrimann - Cloud engineer, founder of bespinian, and public speaker on cloud-native, DevOps, and Kubernetes topics."
+      content="Lena Fuhrimann - Bern-based cloud engineer, founder of bespinian, and conference speaker on private LLMs, digital sovereignty, Kubernetes and platform engineering."
     />
-    <meta property="og:url" content="https://cloudlena.ch" />
+    <meta property="og:url" content="https://cloudlena.ch/" />
+    <meta property="og:site_name" content="cloudlena.ch" />
     <meta property="og:locale" content="en_US" />
     <meta property="profile:first_name" content="Lena" />
     <meta property="profile:last_name" content="Fuhrimann" />
@@ -40,59 +43,74 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:alt" content="Lena Fuhrimann speaking on stage" />
+    <!-- X falls back to the og:* tags for title, description and image -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Lena Fuhrimann - Cloud Engineer &amp; Speaker"
-    />
-    <meta
-      name="twitter:description"
-      content="Lena Fuhrimann - Cloud engineer, founder of bespinian, and public speaker on cloud-native, DevOps, and Kubernetes topics."
-    />
-    <meta
-      name="twitter:image"
-      content="https://cloudlena.ch/images/social.jpg"
-    />
     <meta name="twitter:image:alt" content="Lena Fuhrimann speaking on stage" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Lena Fuhrimann",
-        "url": "https://cloudlena.ch",
-        "jobTitle": "Cloud Engineer & Public Speaker",
-        "worksFor": { "@type": "Organization", "name": "bespinian" },
-        "knowsAbout": [
-          "Cloud Native",
-          "DevOps",
-          "Kubernetes",
-          "Platform Engineering",
-          "AI"
-        ],
-        "sameAs": [
-          "https://github.com/cloudlena",
-          "https://www.linkedin.com/in/lena-fuhrimann"
-        ]
+        "@type": "ProfilePage",
+        "url": "https://cloudlena.ch/",
+        "dateModified": "2026-11-28",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://cloudlena.ch/#person",
+          "name": "Lena Fuhrimann",
+          "alternateName": "cloudlena",
+          "url": "https://cloudlena.ch/",
+          "image": "https://cloudlena.ch/images/social.jpg",
+          "description": "Bern-based cloud engineer and founder of bespinian. Speaks at conferences and meetups in Switzerland and Germany on running private LLMs, digital sovereignty, Kubernetes and platform engineering.",
+          "jobTitle": "Cloud Engineer & Public Speaker",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "bespinian",
+            "url": "https://bespinian.io",
+            "founder": { "@id": "https://cloudlena.ch/#person" }
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bern",
+            "addressCountry": "CH"
+          },
+          "knowsLanguage": ["en", "de"],
+          "knowsAbout": [
+            "Large Language Models",
+            "Local AI",
+            "Digital Sovereignty",
+            "Kubernetes",
+            "Cloud Native",
+            "Platform Engineering",
+            "DevOps",
+            "Go"
+          ],
+          "sameAs": [
+            "https://github.com/cloudlena",
+            "https://www.linkedin.com/in/lena-fuhrimann/"
+          ]
+        }
       }
     </script>
     <meta name="theme-color" content="#1a1b26" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="preload"
-      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=optional"
-      as="style"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
+      href="fonts/fira-code-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
-    <noscript
-      ><link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=optional"
-    /></noscript>
     <style>
+      /* Fira Code variable (latin subset), SIL OFL 1.1 - see fonts/OFL.txt */
+      @font-face {
+        font-family: "Fira Code";
+        font-style: normal;
+        font-weight: 300 700;
+        font-display: optional;
+        src: url("fonts/fira-code-latin.woff2") format("woff2");
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+          U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191,
+          U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
       :root {
         --bg: #1a1b26;
         --bg2: #16161e;
@@ -106,21 +124,24 @@
         --accent: #bb9af7;
         --accent-2: #9d7cd8;
         --accent-soft: rgba(187, 154, 247, 0.14);
+        --glow: rgba(187, 154, 247, 0.6);
         --green: #9ece6a;
         --mono: "Fira Code", ui-monospace, "SF Mono", Menlo, monospace;
         --maxw: 940px;
         --topbar-h: 42px;
+        color-scheme: dark;
       }
       * {
         box-sizing: border-box;
       }
-      html {
-        scroll-behavior: smooth;
+      @media (prefers-reduced-motion: no-preference) {
+        html {
+          scroll-behavior: smooth;
+        }
       }
       body {
         margin: 0;
         background: var(--bg);
-        background-attachment: fixed;
         color: var(--text);
         font-family: var(--mono);
         font-size: 15px;
@@ -156,8 +177,8 @@
 
       .wrap {
         max-width: var(--maxw);
-        margin: 0 auto;
-        padding: 0 28px;
+        margin-inline: auto;
+        padding-inline: 28px;
       }
 
       .pr {
@@ -165,9 +186,6 @@
       }
       .pr::after {
         content: " ";
-      }
-      .dim {
-        color: var(--dim);
       }
       .faint {
         color: var(--faint);
@@ -181,14 +199,12 @@
         position: sticky;
         top: 0;
         z-index: 20;
-        background: rgba(22, 22, 30, 0.85);
+        background: color-mix(in srgb, var(--bg2) 85%, transparent);
         backdrop-filter: blur(10px);
         border-bottom: 1px solid var(--border);
       }
       .topbar .inner {
-        max-width: var(--maxw);
-        margin: 0 auto;
-        padding: 11px 28px;
+        padding-block: 11px;
         display: flex;
         align-items: center;
         gap: 14px;
@@ -202,6 +218,15 @@
         height: 11px;
         border-radius: 50%;
         display: block;
+      }
+      .dots i:nth-child(1) {
+        background: #ff5f57;
+      }
+      .dots i:nth-child(2) {
+        background: #febc2e;
+      }
+      .dots i:nth-child(3) {
+        background: #28c840;
       }
       .winttl {
         color: var(--faint);
@@ -228,18 +253,17 @@
         height: 8px;
         border-radius: 50%;
         background: var(--green);
-        box-shadow: 0 0 0 0 rgba(158, 206, 106, 0.5);
         animation: pulse 2.6s infinite;
       }
       @keyframes pulse {
         0% {
-          box-shadow: 0 0 0 0 rgba(158, 206, 106, 0.45);
+          box-shadow: 0 0 0 0 color-mix(in srgb, var(--green) 45%, transparent);
         }
         70% {
-          box-shadow: 0 0 0 7px rgba(158, 206, 106, 0);
+          box-shadow: 0 0 0 7px transparent;
         }
         100% {
-          box-shadow: 0 0 0 0 rgba(158, 206, 106, 0);
+          box-shadow: 0 0 0 0 transparent;
         }
       }
 
@@ -257,7 +281,7 @@
         align-items: center;
         gap: 9px;
         white-space: nowrap;
-        box-shadow: 0 6px 18px -8px rgba(122, 162, 247, 0.7);
+        box-shadow: 0 6px 18px -8px var(--glow);
         transition:
           transform 0.12s ease,
           box-shadow 0.12s ease,
@@ -266,7 +290,7 @@
       .btn:hover {
         transform: translateY(-1px);
         filter: brightness(1.07);
-        box-shadow: 0 10px 24px -8px rgba(122, 162, 247, 0.9);
+        box-shadow: 0 10px 24px -8px var(--glow);
       }
       .btn:active {
         transform: translateY(0);
@@ -276,7 +300,7 @@
         font-size: 12.5px;
       }
       .btn .bicon {
-        font-weight: 800;
+        font-weight: 700;
         opacity: 0.9;
         display: inline-flex;
         align-items: center;
@@ -302,10 +326,11 @@
       .hero h1 {
         font-size: clamp(40px, 7vw, 74px);
         line-height: 0.98;
-        font-weight: 800;
+        font-weight: 700;
         letter-spacing: -0.02em;
         margin: 0;
         color: var(--text);
+        text-wrap: balance;
       }
       .hero h1 .caret {
         color: var(--accent);
@@ -334,6 +359,28 @@
         max-width: 580px;
         margin: 22px 0 0;
         line-height: 1.6;
+        text-wrap: pretty;
+      }
+      .hero .topics {
+        color: var(--dim);
+        font-size: 14px;
+        max-width: 580px;
+        margin: 14px 0 0;
+        line-height: 1.6;
+      }
+      .hero .topics .pr {
+        color: var(--faint);
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+        border: 0;
       }
       .booking {
         margin-top: 30px;
@@ -354,7 +401,10 @@
         border: 1px solid var(--border);
         padding: 5px 12px;
         border-radius: 999px;
-        transition: all 0.12s ease;
+        transition:
+          color 0.12s ease,
+          border-color 0.12s ease,
+          transform 0.12s ease;
         background: rgba(255, 255, 255, 0.012);
       }
       .links a:hover {
@@ -368,20 +418,23 @@
       }
 
       /* ---------- controls ---------- */
+      /* filter tabs, search and the results line need JS - hide them without it */
+      html:not(.js) .controls,
+      html:not(.js) .resline {
+        display: none;
+      }
       .controls {
         position: sticky;
         top: var(--topbar-h);
         z-index: 15;
-        background: rgba(22, 22, 30, 0.85);
+        background: color-mix(in srgb, var(--bg2) 85%, transparent);
         backdrop-filter: blur(10px);
         border-top: 1px solid var(--border);
         border-bottom: 1px solid var(--border);
         margin-top: 22px;
       }
       .controls .inner {
-        max-width: var(--maxw);
-        margin: 0 auto;
-        padding: 13px 28px;
+        padding-block: 13px;
         display: flex;
         align-items: center;
         gap: 12px;
@@ -409,7 +462,10 @@
         display: inline-flex;
         align-items: center;
         gap: 7px;
-        transition: all 0.12s ease;
+        transition:
+          color 0.12s ease,
+          border-color 0.12s ease,
+          background 0.12s ease;
       }
       .tab:hover {
         border-color: var(--border-2);
@@ -427,9 +483,6 @@
       }
       .tab.on .ct {
         color: var(--accent);
-      }
-      .grow {
-        flex: 1;
       }
       .grep {
         display: flex;
@@ -456,6 +509,10 @@
         font-family: var(--mono);
         font-size: 13px;
         width: 100%;
+        appearance: none;
+      }
+      .grep input::-webkit-search-cancel-button {
+        display: none;
       }
       .grep input::placeholder {
         color: var(--faint);
@@ -481,10 +538,10 @@
       .grep .clr:hover {
         color: var(--accent);
       }
-      .grep.has-q .clr {
+      .grep:has(input:not(:placeholder-shown)) .clr {
         display: inline;
       }
-      .grep.has-q .kbd {
+      .grep:has(input:not(:placeholder-shown)) .kbd {
         display: none;
       }
 
@@ -521,10 +578,14 @@
         background: var(--panel);
         cursor: pointer;
         transition:
+          opacity 0.4s ease,
           border-color 0.16s ease,
           transform 0.16s ease,
           box-shadow 0.16s ease,
           background 0.16s ease;
+      }
+      .item[hidden] {
+        display: none;
       }
       .js .item {
         opacity: 0;
@@ -539,12 +600,13 @@
           opacity: 1 !important;
           transform: none !important;
         }
+        .avail .led,
+        .hero h1 .caret {
+          animation: none;
+        }
       }
-      .item:hover {
+      .item.open {
         border-color: var(--accent);
-        transform: translateY(-2px);
-        box-shadow: 0 16px 38px -20px rgba(122, 162, 247, 0.6);
-        background: var(--panel-2);
       }
       .item .marker {
         color: var(--faint);
@@ -555,20 +617,17 @@
       .item .marker::before {
         content: counter(item-counter, decimal-leading-zero);
       }
-      .item:hover .marker {
-        color: var(--accent);
-      }
       .poster {
         position: relative;
         width: 168px;
+        aspect-ratio: 16/9;
         border-radius: 8px;
         overflow: hidden;
         border: 1px solid var(--border-2);
-        background: #16161e;
+        background: var(--bg2);
         display: flex;
         align-items: center;
         justify-content: center;
-        flex: none;
       }
       .poster img {
         position: absolute;
@@ -578,29 +637,6 @@
         object-fit: cover;
         display: block;
       }
-      .poster.r169 {
-        aspect-ratio: 16/9;
-      }
-      .poster .glyph {
-        font-size: 30px;
-        color: var(--accent);
-        opacity: 0.9;
-      }
-      .poster .ven {
-        position: absolute;
-        left: 9px;
-        bottom: 8px;
-        right: 9px;
-        font-size: 10px;
-        color: var(--dim);
-        line-height: 1.25;
-        text-shadow: 0 1px 4px #000;
-      }
-      .poster .grad {
-        position: absolute;
-        inset: 0;
-        background: rgba(13, 13, 20, 0.36);
-      }
       .poster .shade {
         position: absolute;
         inset: 0;
@@ -608,15 +644,12 @@
         opacity: 0;
         transition: opacity 0.16s ease;
       }
-      .item:hover .poster .shade {
-        opacity: 1;
-      }
       .poster .play {
         position: absolute;
         width: 42px;
         height: 42px;
         border-radius: 50%;
-        background: rgba(22, 22, 30, 0.78);
+        background: color-mix(in srgb, var(--bg2) 78%, transparent);
         border: 1px solid var(--accent);
         display: flex;
         align-items: center;
@@ -627,10 +660,6 @@
           transform 0.16s ease,
           background 0.16s ease;
         z-index: 2;
-      }
-      .item:hover .poster .play {
-        transform: scale(1.12);
-        background: var(--accent);
       }
       .body {
         min-width: 0;
@@ -644,7 +673,7 @@
       }
       .badge {
         font-size: 10px;
-        font-weight: 800;
+        font-weight: 700;
         letter-spacing: 0.14em;
         text-transform: uppercase;
         color: var(--accent);
@@ -663,25 +692,19 @@
         color: var(--faint);
         font-size: 12.5px;
       }
-      .item h2 {
+      .item h3 {
         margin: 0;
         font-size: 18px;
         font-weight: 700;
         line-height: 1.3;
         color: var(--text);
+        text-wrap: balance;
         transition: color 0.16s ease;
       }
-      .item:hover h2 {
-        color: #fff;
-      }
-      .item h2 .arr {
+      .item h3 .arr {
         color: var(--accent);
-        opacity: 0;
         margin-left: 6px;
         transition: opacity 0.16s ease;
-      }
-      .item:hover h2 .arr {
-        opacity: 1;
       }
       .where {
         color: var(--dim);
@@ -701,7 +724,6 @@
       .reveal > div {
         overflow: hidden;
       }
-      .item:hover .reveal,
       .item:focus-within .reveal,
       .item.open .reveal {
         grid-template-rows: 1fr;
@@ -713,6 +735,7 @@
         font-size: 13.5px;
         line-height: 1.6;
         max-width: 600px;
+        text-wrap: pretty;
       }
       .reveal .actions {
         margin-top: 12px;
@@ -746,15 +769,21 @@
         font-size: 14px;
         padding: 40px 4px;
       }
+      .empty button {
+        background: none;
+        border: 0;
+        padding: 0;
+        font: inherit;
+        cursor: pointer;
+      }
 
       @media (max-width: 720px) {
         .wrap {
-          padding: 0 18px;
+          padding-inline: 18px;
         }
         .topbar .inner {
-          padding: 10px 18px;
+          padding-block: 10px;
           gap: 10px;
-          flex-wrap: nowrap;
         }
         .dots {
           display: none;
@@ -768,17 +797,12 @@
           white-space: nowrap;
           min-width: 0;
         }
-        .controls {
-          top: var(--topbar-h);
-        }
         .controls .inner {
-          padding: 11px 18px;
+          padding-block: 11px;
           gap: 10px;
         }
-        .controls .lead {
-          display: none;
-        }
-        .grow {
+        .controls .lead,
+        .controls .spacer {
           display: none;
         }
         .grep {
@@ -808,39 +832,49 @@
         }
       }
 
-      @media (hover: none) {
-        .item:hover .reveal {
-          grid-template-rows: 0fr;
-          opacity: 0;
-          margin-top: 0;
+      /* card hover effects only where hovering exists - on touch screens the
+         description opens by tapping the card (.open) instead */
+      @media (hover: hover) {
+        .item:hover {
+          border-color: var(--accent);
+          transform: translateY(-2px);
+          box-shadow: 0 16px 38px -20px var(--glow);
+          background: var(--panel-2);
         }
-        .item.open .reveal {
+        .item:hover .marker {
+          color: var(--accent);
+        }
+        .item:hover .poster .shade {
+          opacity: 1;
+        }
+        .item:hover .poster .play {
+          transform: scale(1.12);
+          background: var(--accent);
+        }
+        .item:hover h3 {
+          color: #fff;
+        }
+        .item h3 .arr {
+          opacity: 0;
+        }
+        .item:hover h3 .arr {
+          opacity: 1;
+        }
+        .item:hover .reveal {
           grid-template-rows: 1fr;
           opacity: 1;
           margin-top: 11px;
-        }
-        .item:hover {
-          transform: none;
-          box-shadow: none;
-          border-color: var(--border);
-          background: var(--panel);
-        }
-        .item.open {
-          border-color: var(--accent);
-        }
-        .item h2 .arr {
-          opacity: 1;
         }
       }
     </style>
   </head>
   <body>
     <div class="topbar">
-      <div class="inner">
+      <div class="inner wrap">
         <div class="dots" aria-hidden="true">
-          <i style="background: #ff5f57"></i>
-          <i style="background: #febc2e"></i>
-          <i style="background: #28c840"></i>
+          <i></i>
+          <i></i>
+          <i></i>
         </div>
         <span class="winttl"><b>lena@cloud</b>: ~/feed</span>
         <span class="spacer"></span>
@@ -854,8 +888,15 @@
       <div class="role">Cloud Engineer &amp; Speaker</div>
       <div class="loc">Bern, Switzerland · engineering since 2012</div>
       <p class="bio">
-        Founder of bespinian. I help platform teams ship faster on Kubernetes
-        &amp; AWS - and I love sharing what I learn.
+        Founder of bespinian. I help teams run fast, private LLMs on their own
+        infrastructure and ship faster on Kubernetes - and I've shared what I
+        learn in 30+ talks at conferences and meetups across Switzerland and
+        Germany, from DINAcon and Swiss Software Festival to KCD Suisse Romande
+        at CERN.
+      </p>
+      <p class="topics">
+        <span class="pr">#</span> talks on: private &amp; local LLMs · digital
+        sovereignty · Kubernetes · platform engineering · Go
       </p>
       <div class="booking">
         <a
@@ -871,13 +912,13 @@
         <a
           href="https://github.com/cloudlena"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           ><span class="g">gh</span>github</a
         >
         <a
           href="https://www.linkedin.com/in/lena-fuhrimann/"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           ><span class="g">in</span>linkedin</a
         >
         <a
@@ -894,31 +935,31 @@
     </header>
 
     <div class="controls">
-      <div class="inner">
+      <div class="inner wrap">
         <span class="lead"><span class="pr">$</span> feed --type</span>
         <div class="tabs">
           <button class="tab on" data-filter="all" aria-pressed="true">
-            all <span class="ct" id="ct-all">62</span>
+            all <span class="ct"></span>
           </button>
           <button class="tab" data-filter="talk" aria-pressed="false">
-            talks <span class="ct" id="ct-talk">31</span>
+            talks <span class="ct"></span>
           </button>
           <button class="tab" data-filter="podcast" aria-pressed="false">
-            podcasts <span class="ct" id="ct-podcast">2</span>
+            podcasts <span class="ct"></span>
           </button>
           <button class="tab" data-filter="post" aria-pressed="false">
-            posts <span class="ct" id="ct-post">24</span>
+            posts <span class="ct"></span>
           </button>
           <button class="tab" data-filter="oss" aria-pressed="false">
-            oss <span class="ct" id="ct-oss">5</span>
+            oss <span class="ct"></span>
           </button>
         </div>
-        <span class="grow"></span>
-        <div class="grep" id="grep-wrap">
+        <span class="spacer"></span>
+        <div class="grep">
           <span class="pr">$</span>
           <input
             id="search"
-            type="text"
+            type="search"
             placeholder="grep - title, venue, type…"
             aria-label="Search feed"
           />
@@ -937,34 +978,39 @@
     </div>
 
     <main class="feed wrap">
-      <div class="resline" id="resline">
-        <span class="pr">›</span> <b>62</b> entries · sorted by date desc
+      <h2 class="sr-only">Talks, podcasts, articles &amp; open source</h2>
+      <div class="resline" aria-live="polite" aria-atomic="true">
+        <span class="pr">›</span> <b id="res-count"></b>
+        <span id="res-noun"></span
+        ><span id="res-type" hidden> · type=<b></b></span
+        ><span id="res-query" hidden> · grep=<b></b></span>
+        · sorted by date desc
       </div>
       <div class="list" id="list">
-        <article class="item" data-type="talk" aria-expanded="false">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/agentic-days-2026.webp" alt="" loading="lazy" />
             <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Nov 2026</span>
+              <time class="date" datetime="2026-11">Nov 2026</time>
               <span class="sep">·</span>
               <span class="meta">lightning talk</span>
             </div>
-            <h2><a href="https://www.agenticdays.com/session/1243898-a-practical-guide-to-fast-and-private-llms" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Private LLMs</a><span class="arr" aria-hidden="true">↗</span></h2>
-            <div class="where">@ Agentic Engineering Days 2026 · Zurich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <h3><a href="https://www.agenticdays.com/session/1243898-a-practical-guide-to-fast-and-private-llms" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Private LLMs</a><span class="arr" aria-hidden="true">↗</span></h3>
+            <div class="where">@ Agentic Engineering Days 2026 · Zürich</div>
+            <div class="reveal"><div>
               <p class="desc">A whirlwind tour of rolling your own AI - practical tips and tools for hobbyists and teams who want to run their own LLMs in a private and sustainable setup. Covers choosing the right model architecture, optimizing it, picking hardware, and putting together a software stack with tools like llama.cpp, Ollama and vLLM.</p>
-              <div class="actions"><a class="btn sm" href="https://www.agenticdays.com/session/1243898-a-practical-guide-to-fast-and-private-llms" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.agenticdays.com/session/1243898-a-practical-guide-to-fast-and-private-llms" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/yt-4gkb738vo_w.webp" alt="" loading="lazy" />
             <div class="shade"></div>
             <span class="play">▶</span>
@@ -972,168 +1018,168 @@
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Nov 2026</span>
+              <time class="date" datetime="2026-11">Nov 2026</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=4gkb738vo_w" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Sustainable LLMs</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=4gkb738vo_w" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Sustainable LLMs</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ DINAcon 2026 · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Running smaller and more efficient LLMs on your infrastructure can have a big impact on your ecological footprint. Different methods of how to run LLMs on your own infrastructure - a practical guide with knowledge, tips, and tricks that are directly applicable for hobbyists and small teams who want to explore that field.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=4gkb738vo_w" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=4gkb738vo_w" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/women-leadership-unibe-2026.webp" alt="" loading="lazy" />
             <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Nov 2026</span>
+              <time class="date" datetime="2026-11">Nov 2026</time>
               <span class="sep">·</span>
               <span class="meta">panel</span>
             </div>
-            <h2><a href="https://womenleadership.unibe.ch/program/index_eng.html" target="_blank" rel="noopener noreferrer">My Way to Lead: There Is No Single Path to Leadership</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://womenleadership.unibe.ch/program/index_eng.html" target="_blank" rel="noopener noreferrer">My Way to Lead: There Is No Single Path to Leadership</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Women &amp; Leadership Conference, University of Bern · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A panel discussion on the many different routes into leadership - sharing personal journeys and showing that there is no single path to becoming a leader.</p>
-              <div class="actions"><a class="btn sm" href="https://womenleadership.unibe.ch/program/index_eng.html" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://womenleadership.unibe.ch/program/index_eng.html" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/go-meetup-bern-2026.webp" alt="" loading="lazy" />
             <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Nov 2026</span>
+              <time class="date" datetime="2026-11">Nov 2026</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.meetup.com/berner-go-meetup/events/316607124" target="_blank" rel="noopener noreferrer">28M Tokens per Minute: Is Go the Right Tool?</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.meetup.com/berner-go-meetup/events/316607124" target="_blank" rel="noopener noreferrer">28M Tokens per Minute: Is Go the Right Tool?</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Bärner Go Meetup · PostFinance · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">We built a cloud-native AI gateway in Go. It handles many concurrent requests and can currently process 28 million tokens per minute per instance. A look at the issues we had, the problems we solved, the frustrations we encountered, and how Go helped with all of them.</p>
-              <div class="actions"><a class="btn sm" href="https://www.meetup.com/berner-go-meetup/events/316607124" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.meetup.com/berner-go-meetup/events/316607124" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/xelon-2026.webp" alt="" loading="lazy" />
             <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Oct 2026</span>
+              <time class="date" datetime="2026-10">Oct 2026</time>
               <span class="sep">·</span>
               <span class="meta">interview</span>
             </div>
-            <h2><a href="https://www.xelon.ch/en/blog/cloud-native-souver%C3%A4nit%C3%A4t" target="_blank" rel="noopener noreferrer">Cloud Native Pioneer: &quot;Sovereignty Is a Spectrum&quot;</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.xelon.ch/en/blog/cloud-native-souver%C3%A4nit%C3%A4t" target="_blank" rel="noopener noreferrer">Cloud Native Pioneer: &quot;Sovereignty Is a Spectrum&quot;</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Xelon Blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">An interview on how cloud native changes team culture and collaboration, not just technology, and why the human side often decides whether the shift lasts. Also: why data sovereignty is a spectrum rather than a yes-or-no question, and how to choose AI models per use case by weighing performance, data control and cost.</p>
-              <div class="actions"><a class="btn sm" href="https://www.xelon.ch/en/blog/cloud-native-souver%C3%A4nit%C3%A4t" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.xelon.ch/en/blog/cloud-native-souver%C3%A4nit%C3%A4t" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="oss" aria-expanded="false">
+        <article class="item" data-type="oss">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/oss-keera-chat.webp" alt="" loading="lazy" />
             <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">oss</span>
-              <span class="date">Oct 2026</span>
+              <time class="date" datetime="2026-10">Oct 2026</time>
               <span class="sep">·</span>
               <span class="meta">Go · AI chat</span>
             </div>
-            <h2><a href="https://github.com/bespinian/keera-chat" target="_blank" rel="noopener noreferrer">Keera Chat - A Chat App for the People Behind a Keera Gateway</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://github.com/bespinian/keera-chat" target="_blank" rel="noopener noreferrer">Keera Chat - A Chat App for the People Behind a Keera Gateway</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ github.com/bespinian/keera-chat</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A browser chat like ChatGPT or Claude that signs people in through Keera Gateway and sends every message with their own key, so it meets the same guardrails, budgets, filters and audit log as any other request. It only offers the models a person may use, and keeps conversations in their browser instead of on a server.</p>
-              <div class="actions"><a class="btn sm" href="https://github.com/bespinian/keera-chat" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://github.com/bespinian/keera-chat" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/cudos-2026.webp" alt="" loading="lazy" />
             <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Oct 2026</span>
+              <time class="date" datetime="2026-10">Oct 2026</time>
               <span class="sep">·</span>
               <span class="meta">seminar talk</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/cudos-ag_jetzt-f%C3%BCr-unser-seminar-im-rahmen-der-activity-7501242196403077120-29mL" target="_blank" rel="noopener noreferrer">Local AI and Digital Sovereignty</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/cudos-ag_jetzt-f%C3%BCr-unser-seminar-im-rahmen-der-activity-7501242196403077120-29mL" target="_blank" rel="noopener noreferrer">Local AI and Digital Sovereignty</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Cudos Seminar, Swiss {ai} Weeks · Fahrweid</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Using AI without handing your data to the big cloud providers. A practical walkthrough of running LLMs locally and on-prem - covering model selection, inference performance, and keeping sensitive data out of third-party hands - and how far digital sovereignty can realistically go.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/cudos-ag_jetzt-f%C3%BCr-unser-seminar-im-rahmen-der-activity-7501242196403077120-29mL" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/cudos-ag_jetzt-f%C3%BCr-unser-seminar-im-rahmen-der-activity-7501242196403077120-29mL" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="oss" aria-expanded="false">
+        <article class="item" data-type="oss">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/oss-keera-gateway.webp" alt="" loading="lazy" />
             <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">oss</span>
-              <span class="date">Sep 2026</span>
+              <time class="date" datetime="2026-09">Sep 2026</time>
               <span class="sep">·</span>
               <span class="meta">Go · LLM gateway</span>
             </div>
-            <h2><a href="https://github.com/bespinian/keera-gateway" target="_blank" rel="noopener noreferrer">Keera Gateway - One Endpoint for Every Model in the Company</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://github.com/bespinian/keera-gateway" target="_blank" rel="noopener noreferrer">Keera Gateway - One Endpoint for Every Model in the Company</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ github.com/bespinian/keera-gateway</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A single Go binary in front of every model you self-host or license. It speaks the OpenAI and Anthropic APIs, so tools like Claude Code and Codex work unchanged, and enforces guardrails, budgets and per-key model access. It also filters secrets and personal data out of prompts and writes every request to an audit log - in your own infrastructure or a Swiss data centre.</p>
-              <div class="actions"><a class="btn sm" href="https://github.com/bespinian/keera-gateway" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://github.com/bespinian/keera-gateway" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/chaostreff-bern-2026.webp" alt="" loading="lazy" />
             <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Sep 2026</span>
+              <time class="date" datetime="2026-09">Sep 2026</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.chaostreffbern.ch/home-assistant-vortrag-2026.html" target="_blank" rel="noopener noreferrer">Home Assistant: Open Source Home Automation</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.chaostreffbern.ch/home-assistant-vortrag-2026.html" target="_blank" rel="noopener noreferrer">Home Assistant: Open Source Home Automation</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Chaostreff Bern · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">If you want to automate your home with open source, there's no way around Home Assistant. Over the past few years the project has built a huge community and become the de facto standard - even proprietary smart home products that advertise local, cloud-free operation now have to support it to succeed. A look at the background of the project and practical examples from real-world use.</p>
-              <div class="actions"><a class="btn sm" href="https://www.chaostreffbern.ch/home-assistant-vortrag-2026.html" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.chaostreffbern.ch/home-assistant-vortrag-2026.html" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/yt-GXBMPaINcR4.webp" alt="" loading="lazy" />
             <div class="shade"></div>
             <span class="play">▶</span>
@@ -1141,21 +1187,21 @@
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Sep 2026</span>
+              <time class="date" datetime="2026-09">Sep 2026</time>
               <span class="sep">·</span>
               <span class="meta">tech talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=GXBMPaINcR4" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Private LLMs</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=GXBMPaINcR4" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Private LLMs</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Nine TechTalk #29 · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Running LLMs fast and keeping your data private often feel like competing goals, especially once you move away from the big cloud APIs. A practical guide to deploying LLMs that are both performant and privacy-respecting - the tools, trade-offs, and architecture decisions that actually make a difference.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=GXBMPaINcR4" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=GXBMPaINcR4" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true">
+          <div class="poster" aria-hidden="true">
             <img src="images/yt-PlD-uIW3M3o.webp" alt="" loading="lazy" />
             <div class="shade"></div>
             <span class="play">▶</span>
@@ -1163,939 +1209,1102 @@
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Jul 2026</span>
+              <time class="date" datetime="2026-07">Jul 2026</time>
               <span class="sep">·</span>
               <span class="meta">tech talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=PlD-uIW3M3o" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Private LLMs</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=PlD-uIW3M3o" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Private LLMs</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Karakun Tech Talk · Basel</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A practical walkthrough of running LLMs locally and on-prem - covering model selection, inference performance, and keeping sensitive data out of third-party hands. Given as an internal Tech Talk at Karakun.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=PlD-uIW3M3o" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=PlD-uIW3M3o" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:0ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/ssf-2026.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/ssf-2026.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Jun 2026</span>
+              <time class="date" datetime="2026-06">Jun 2026</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.swiss-software-festival.ch/archive/swiss-software-festival-2026/program/tech-track-3-artificial-intelligence.html" target="_blank" rel="noopener noreferrer">Run Your Own LLM for Profit and Sovereignty</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.swiss-software-festival.ch/archive/swiss-software-festival-2026/program/tech-track-3-artificial-intelligence.html" target="_blank" rel="noopener noreferrer">Run Your Own LLM for Profit and Sovereignty</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Swiss Software Festival 2026 · Basel</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Why running your own LLM makes sense - both as a business decision and as a matter of data sovereignty. A practical look at self-hosted models, the tradeoffs versus managed APIs, and how to get started without a data center.</p>
-              <div class="actions"><a class="btn sm" href="https://www.swiss-software-festival.ch/archive/swiss-software-festival-2026/program/tech-track-3-artificial-intelligence.html" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.swiss-software-festival.ch/archive/swiss-software-festival-2026/program/tech-track-3-artificial-intelligence.html" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:28ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-MQDw05sokZk.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">▶</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-MQDw05sokZk.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">▶</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Jun 2026</span>
+              <time class="date" datetime="2026-06">Jun 2026</time>
               <span class="sep">·</span>
               <span class="meta">panel</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=MQDw05sokZk" target="_blank" rel="noopener noreferrer">Panel Discussion: Digital Sovereignty Perspectives from the Ecosystem</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=MQDw05sokZk" target="_blank" rel="noopener noreferrer">Panel Discussion: Digital Sovereignty Perspectives from the Ecosystem</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Cloud Native Zürich 2026 · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A panel on digital sovereignty at Cloud Native Zürich 2026 - exploring what it means for organizations to own their infrastructure, data, and AI stack in an era of hyperscaler dependency.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=MQDw05sokZk" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=MQDw05sokZk" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:56ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/osaic-2026.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/osaic-2026.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">May 2026</span>
+              <time class="date" datetime="2026-05">May 2026</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.ch-open.ch/open-source-ai-conference-2026/" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Private LLMs</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.ch-open.ch/open-source-ai-conference-2026/" target="_blank" rel="noopener noreferrer">A Practical Guide to Fast and Private LLMs</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Open Source AI Conference 2026 · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A practical walkthrough of running LLMs locally and on-prem - covering model selection, inference performance, and keeping sensitive data out of third-party hands.</p>
-              <div class="actions"><a class="btn sm" href="https://www.ch-open.ch/open-source-ai-conference-2026/" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.ch-open.ch/open-source-ai-conference-2026/" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:84ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/netzwoche-2026.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/netzwoche-2026.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">May 2026</span>
+              <time class="date" datetime="2026-05">May 2026</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://www.netzwoche.ch/news/2026-05-22/so-kommt-fast-jeder-zu-einer-eigenen-ki" target="_blank" rel="noopener noreferrer">How Almost Anyone Can Get Their Own AI</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.netzwoche.ch/news/2026-05-22/so-kommt-fast-jeder-zu-einer-eigenen-ki" target="_blank" rel="noopener noreferrer">How Almost Anyone Can Get Their Own AI</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Netzwoche · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Netzwoche covers the second Open Source AI Conference in Bern - featuring speakers on open Swiss language models, AI ethics, and practical tools for running your own LLM without depending on big tech.</p>
-              <div class="actions"><a class="btn sm" href="https://www.netzwoche.ch/news/2026-05-22/so-kommt-fast-jeder-zu-einer-eigenen-ki" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.netzwoche.ch/news/2026-05-22/so-kommt-fast-jeder-zu-einer-eigenen-ki" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:112ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-a4Rj04nmuO4.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">▶</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-a4Rj04nmuO4.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">▶</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">May 2026</span>
+              <time class="date" datetime="2026-05">May 2026</time>
               <span class="sep">·</span>
               <span class="meta">ignite talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=a4Rj04nmuO4" target="_blank" rel="noopener noreferrer">Pragmatic AI Adoption Is Hard!</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=a4Rj04nmuO4" target="_blank" rel="noopener noreferrer">Pragmatic AI Adoption Is Hard!</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ DevOpsDays Zürich 2026 · Ignite · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A 5-minute, 20-slide Ignite take on adopting AI where it actually adds value - without creating chaos or risk.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=a4Rj04nmuO4" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=a4Rj04nmuO4" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="podcast" aria-expanded="false" style="transition-delay:140ms">
+        <article class="item" data-type="podcast">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-FD-8QWGV7Fs.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">♪</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-FD-8QWGV7Fs.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">♪</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">podcast</span>
-              <span class="date">May 2026</span>
+              <time class="date" datetime="2026-05">May 2026</time>
               <span class="sep">·</span>
               <span class="meta">guest appearance</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=FD-8QWGV7Fs" target="_blank" rel="noopener noreferrer">Who Needs a Server?</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=FD-8QWGV7Fs" target="_blank" rel="noopener noreferrer">Who Needs a Server?</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Adventures in DevOps</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Clearing up the confusion around serverless - why it's a spectrum, not just FaaS, and why the real saving is engineering time, not the cloud bill.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=FD-8QWGV7Fs" target="_blank" rel="noopener noreferrer" tabindex="-1">Listen / watch ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=FD-8QWGV7Fs" target="_blank" rel="noopener noreferrer" tabindex="-1">Listen / watch ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="podcast" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="podcast">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-hldUjs4FPQQ.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">♪</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-hldUjs4FPQQ.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">♪</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">podcast</span>
-              <span class="date">Mar 2026</span>
+              <time class="date" datetime="2026-03">Mar 2026</time>
               <span class="sep">·</span>
               <span class="meta">guest appearance</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=hldUjs4FPQQ" target="_blank" rel="noopener noreferrer">She Built a 100-Client Cloud Company in Switzerland</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=hldUjs4FPQQ" target="_blank" rel="noopener noreferrer">She Built a 100-Client Cloud Company in Switzerland</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Let's Talk Podcast</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">How bespinian grew to serve 100+ clients - the founding story, building a team, and lessons from running a cloud-native consultancy in Switzerland.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=hldUjs4FPQQ" target="_blank" rel="noopener noreferrer" tabindex="-1">Listen / watch ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=hldUjs4FPQQ" target="_blank" rel="noopener noreferrer" tabindex="-1">Listen / watch ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-LUtaXaMs1zA.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">▶</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-LUtaXaMs1zA.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">▶</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Dec 2025</span>
+              <time class="date" datetime="2025-12">Dec 2025</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=LUtaXaMs1zA" target="_blank" rel="noopener noreferrer">Hosting LLMs on Kubernetes for Digital Sovereignty</a><span class="arr" aria-hidden="true">↗</span></h2>
-            <div class="where">@ KCD Suisse Romande · Genève, CERN · Genève</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <h3><a href="https://www.youtube.com/watch?v=LUtaXaMs1zA" target="_blank" rel="noopener noreferrer">Hosting LLMs on Kubernetes for Digital Sovereignty</a><span class="arr" aria-hidden="true">↗</span></h3>
+            <div class="where">@ KCD Suisse Romande · CERN · Genève</div>
+            <div class="reveal"><div>
               <p class="desc">From the December 2025 Kubernetes Community Days Suisse Romande at CERN - how to host LLMs on Kubernetes to keep data under your control.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=LUtaXaMs1zA" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=LUtaXaMs1zA" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-IidP7UgWPc8.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">▶</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-IidP7UgWPc8.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">▶</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Dec 2025</span>
+              <time class="date" datetime="2025-12">Dec 2025</time>
               <span class="sep">·</span>
               <span class="meta">panel</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=IidP7UgWPc8" target="_blank" rel="noopener noreferrer">Panel: Kubernetes for AI or AI for Kubernetes</a><span class="arr" aria-hidden="true">↗</span></h2>
-            <div class="where">@ KCD Suisse Romande · Genève, CERN · Genève</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <h3><a href="https://www.youtube.com/watch?v=IidP7UgWPc8" target="_blank" rel="noopener noreferrer">Panel: Kubernetes for AI or AI for Kubernetes</a><span class="arr" aria-hidden="true">↗</span></h3>
+            <div class="where">@ KCD Suisse Romande · CERN · Genève</div>
+            <div class="reveal"><div>
               <p class="desc">Panel discussion at Kubernetes Community Days Suisse Romande - exploring whether Kubernetes is the right platform for AI workloads, and how AI might change the way we operate Kubernetes.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=IidP7UgWPc8" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=IidP7UgWPc8" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/ost-2025.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/ost-2025.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Dec 2025</span>
+              <time class="date" datetime="2025-12">Dec 2025</time>
               <span class="sep">·</span>
               <span class="meta">guest lecture</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/marc-fritsche_nicht-jedes-level-in-der-cloud-ist-einfach-activity-7401518295410995200-JAQ9" target="_blank" rel="noopener noreferrer">Level Up Your Serverless Game</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/marc-fritsche_nicht-jedes-level-in-der-cloud-ist-einfach-activity-7401518295410995200-JAQ9" target="_blank" rel="noopener noreferrer">Level Up Your Serverless Game</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ OST – Ostschweizer Fachhochschule · St. Gallen</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Guest lecture on cloud-native migration challenges and serverless best practices for the Cloud Development module at OST.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/marc-fritsche_nicht-jedes-level-in-der-cloud-ist-einfach-activity-7401518295410995200-JAQ9" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/marc-fritsche_nicht-jedes-level-in-der-cloud-ist-einfach-activity-7401518295410995200-JAQ9" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-tough-applications.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-tough-applications.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Dec 2025</span>
+              <time class="date" datetime="2025-12">Dec 2025</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/tough-applications" target="_blank" rel="noopener noreferrer">Building Tough Applications</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/tough-applications" target="_blank" rel="noopener noreferrer">Building Tough Applications</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Building strong cloud applications around four ideas - Tolerance, Fortitude, Resilience and Adaptability.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/tough-applications" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/tough-applications" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/dmb-2025.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/dmb-2025.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Nov 2025</span>
+              <time class="date" datetime="2025-11">Nov 2025</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.meetup.com/devops-bern/events/310420966" target="_blank" rel="noopener noreferrer">Pragmatic AI Adoption</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.meetup.com/devops-bern/events/310420966" target="_blank" rel="noopener noreferrer">Pragmatic AI Adoption</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ DevOps Meetup Bern · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Full house at bespinian HQ for DevOps Meetup Bern - a talk on where AI adoption actually adds value in engineering teams, without the hype.</p>
-              <div class="actions"><a class="btn sm" href="https://www.meetup.com/devops-bern/events/310420966" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.meetup.com/devops-bern/events/310420966" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-llms-on-kubernetes.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-llms-on-kubernetes.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Nov 2025</span>
+              <time class="date" datetime="2025-11">Nov 2025</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/llms-on-kubernetes" target="_blank" rel="noopener noreferrer">Running LLMs on Kubernetes</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/llms-on-kubernetes" target="_blank" rel="noopener noreferrer">Running LLMs on Kubernetes</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Deploying and managing large language models on Kubernetes - Ollama for simple setups, the vLLM Production Stack for high-traffic production.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/llms-on-kubernetes" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/llms-on-kubernetes" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-serverless-game.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-serverless-game.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Sep 2025</span>
+              <time class="date" datetime="2025-09">Sep 2025</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/level-up-your-serverless-game" target="_blank" rel="noopener noreferrer">Level Up Your Serverless Game</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/level-up-your-serverless-game" target="_blank" rel="noopener noreferrer">Level Up Your Serverless Game</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Avoiding common serverless pitfalls - logging, tracing, cold starts, security and deployment strategies.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/level-up-your-serverless-game" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/level-up-your-serverless-game" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-6qLR_8a4tkw.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">▶</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-6qLR_8a4tkw.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">▶</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Sep 2025</span>
+              <time class="date" datetime="2025-09">Sep 2025</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=6qLR_8a4tkw" target="_blank" rel="noopener noreferrer">NixOS: How My Laptop Became Declarative</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=6qLR_8a4tkw" target="_blank" rel="noopener noreferrer">NixOS: How My Laptop Became Declarative</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Nine Internet Solutions · TechTalkThursday #25 · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">What NixOS is, how it works, and the genuinely nice things you can do once your whole machine is declarative and reproducible.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=6qLR_8a4tkw" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=6qLR_8a4tkw" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/ssf-2025.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/ssf-2025.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Jun 2025</span>
+              <time class="date" datetime="2025-06">Jun 2025</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.swiss-software-festival.ch/archive/swiss-software-festival-2025/program/tech-track2-cloud-native.html" target="_blank" rel="noopener noreferrer">My Learnings from Ten Years of Cloud-Native and Serverless</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.swiss-software-festival.ch/archive/swiss-software-festival-2025/program/tech-track2-cloud-native.html" target="_blank" rel="noopener noreferrer">My Learnings from Ten Years of Cloud-Native and Serverless</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Swiss Software Festival 2025 · Basel</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A decade of building and running cloud-native and serverless systems - the patterns that held up, the mistakes worth avoiding, and what the industry got right and wrong along the way.</p>
-              <div class="actions"><a class="btn sm" href="https://www.swiss-software-festival.ch/archive/swiss-software-festival-2025/program/tech-track2-cloud-native.html" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.swiss-software-festival.ch/archive/swiss-software-festival-2025/program/tech-track2-cloud-native.html" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-kSzeBRlY7_I.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">▶</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-kSzeBRlY7_I.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">▶</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Apr 2025</span>
+              <time class="date" datetime="2025-04">Apr 2025</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=kSzeBRlY7_I" target="_blank" rel="noopener noreferrer">Level Up Your Serverless Game</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=kSzeBRlY7_I" target="_blank" rel="noopener noreferrer">Level Up Your Serverless Game</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ DevOpsDays Zürich 2025 · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Playing through the ten levels of writing and deploying serverless apps - the challenges teams hit, and the best practices that get you past them.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=kSzeBRlY7_I" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=kSzeBRlY7_I" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/scsd-2025.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/scsd-2025.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Feb 2025</span>
+              <time class="date" datetime="2025-02">Feb 2025</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/lena-fuhrimann_cloudnativecitizen-cloudnativesecurity-devsecops-activity-7298246282878312449-f48x" target="_blank" rel="noopener noreferrer">Cloud Native Security &amp; DevSecOps</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/lena-fuhrimann_cloudnativecitizen-cloudnativesecurity-devsecops-activity-7298246282878312449-f48x" target="_blank" rel="noopener noreferrer">Cloud Native Security &amp; DevSecOps</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Swiss Cyber Security Days · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Live drawing instead of slides - juggling a microphone and drawing pen at the same time at my first Swiss Cyber Security Days.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/lena-fuhrimann_cloudnativecitizen-cloudnativesecurity-devsecops-activity-7298246282878312449-f48x" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/lena-fuhrimann_cloudnativecitizen-cloudnativesecurity-devsecops-activity-7298246282878312449-f48x" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-Hf0eBEEL0Lk.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">▶</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-Hf0eBEEL0Lk.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">▶</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Nov 2024</span>
+              <time class="date" datetime="2024-11">Nov 2024</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=Hf0eBEEL0Lk&amp;t=2057" target="_blank" rel="noopener noreferrer">Is Serverless a Blatant Cost Trap?</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=Hf0eBEEL0Lk&amp;t=2057" target="_blank" rel="noopener noreferrer">Is Serverless a Blatant Cost Trap?</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Haunted DevOps Meetup · Ergon Informatik · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Busting serverless cost myths with real-world examples - how proactive cost monitoring, ARM architectures, and tools like AWS Lambda Power Tuning keep serverless from becoming a cost trap.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=Hf0eBEEL0Lk&amp;t=2057" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=Hf0eBEEL0Lk&amp;t=2057" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/cloud-native-berlin-2024.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/cloud-native-berlin-2024.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Oct 2024</span>
+              <time class="date" datetime="2024-10">Oct 2024</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/lena-fuhrimann_cloudnativecitizen-berlin-aws-activity-7254398428917448705-s54n" target="_blank" rel="noopener noreferrer">How AWS Lambda &amp; Fargate Work Under the Hood</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/lena-fuhrimann_cloudnativecitizen-berlin-aws-activity-7254398428917448705-s54n" target="_blank" rel="noopener noreferrer">How AWS Lambda &amp; Fargate Work Under the Hood</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Serverless Architecture Conference · Berlin</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A deep dive into how AWS Lambda and Fargate work under the hood, including a live demo of Firecracker - the microVM technology powering them.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/lena-fuhrimann_cloudnativecitizen-berlin-aws-activity-7254398428917448705-s54n" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/lena-fuhrimann_cloudnativecitizen-berlin-aws-activity-7254398428917448705-s54n" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/rust-meetup-2024.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/rust-meetup-2024.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Oct 2024</span>
+              <time class="date" datetime="2024-10">Oct 2024</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/bespinian_cloudnativecitizen-rustlang-serverless-ugcPost-7253075642190057472-hHMy" target="_blank" rel="noopener noreferrer">Serverless on Rust: What the Hack is Firecracker?</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/bespinian_cloudnativecitizen-rustlang-serverless-ugcPost-7253075642190057472-hHMy" target="_blank" rel="noopener noreferrer">Serverless on Rust: What the Hack is Firecracker?</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Rust Meetup · bespinian · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">How Firecracker launches microVMs in under 100ms - and what that means for serverless Rust on AWS Lambda.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/bespinian_cloudnativecitizen-rustlang-serverless-ugcPost-7253075642190057472-hHMy" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/bespinian_cloudnativecitizen-rustlang-serverless-ugcPost-7253075642190057472-hHMy" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/devops-basel-2024.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/devops-basel-2024.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Oct 2024</span>
+              <time class="date" datetime="2024-10">Oct 2024</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.meetup.com/ed9c3cdc-877c-4ecf-af98-0aef85c62379/events/303214101/" target="_blank" rel="noopener noreferrer">Serverless Powertools</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.meetup.com/ed9c3cdc-877c-4ecf-af98-0aef85c62379/events/303214101/" target="_blank" rel="noopener noreferrer">Serverless Powertools</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ DevOps Basel Meetup · Basel</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Efficient large-scale serverless deployment strategies using AWS Lambda Powertools at the relaunched DevOps Basel community meetup.</p>
-              <div class="actions"><a class="btn sm" href="https://www.meetup.com/ed9c3cdc-877c-4ecf-af98-0aef85c62379/events/303214101/" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.meetup.com/ed9c3cdc-877c-4ecf-af98-0aef85c62379/events/303214101/" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/barnerjs-2024.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/barnerjs-2024.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Sep 2024</span>
+              <time class="date" datetime="2024-09">Sep 2024</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/barnerjs-talks_eslint-meetup-javascript-ugcPost-7237385346924105728-jjdE" target="_blank" rel="noopener noreferrer">Best Practices for Operating Serverless Applications in TypeScript</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/barnerjs-talks_eslint-meetup-javascript-ugcPost-7237385346924105728-jjdE" target="_blank" rel="noopener noreferrer">Best Practices for Operating Serverless Applications in TypeScript</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ BärnerJS · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Best practices for building and operating serverless applications in TypeScript, with open-source workshop resources.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/barnerjs-talks_eslint-meetup-javascript-ugcPost-7237385346924105728-jjdE" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/barnerjs-talks_eslint-meetup-javascript-ugcPost-7237385346924105728-jjdE" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/cloudnatives-zurich-2023.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/cloudnatives-zurich-2023.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Nov 2023</span>
+              <time class="date" datetime="2023-11">Nov 2023</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/bespinian_cloudnativecitizen-activity-7327624309642780672-zfdf" target="_blank" rel="noopener noreferrer">Serverless Optimization on AWS</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/bespinian_cloudnativecitizen-activity-7327624309642780672-zfdf" target="_blank" rel="noopener noreferrer">Serverless Optimization on AWS</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Cloud Natives Zurich · AWS · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Building resilient and reliable serverless applications on AWS - covering optimization strategies for performance and cost at the Cloud Natives Zurich meetup.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/bespinian_cloudnativecitizen-activity-7327624309642780672-zfdf" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/bespinian_cloudnativecitizen-activity-7327624309642780672-zfdf" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/slacon-2023.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/slacon-2023.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Oct 2023</span>
+              <time class="date" datetime="2023-10">Oct 2023</time>
               <span class="sep">·</span>
               <span class="meta">talk + workshop</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/bespinian_slacon-cloudnativecitizen-activity-7119975681777618945-ToaV" target="_blank" rel="noopener noreferrer">Is Serverless a Blatant Cost Trap?</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/bespinian_slacon-cloudnativecitizen-activity-7119975681777618945-ToaV" target="_blank" rel="noopener noreferrer">Is Serverless a Blatant Cost Trap?</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ SLACon · Berlin</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Two contributions at SLACon Berlin: a talk busting serverless cost myths and an advanced serverless workshop.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/bespinian_slacon-cloudnativecitizen-activity-7119975681777618945-ToaV" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/bespinian_slacon-cloudnativecitizen-activity-7119975681777618945-ToaV" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/yt-sk6j7_VFhSc.webp" alt="" loading="lazy"><div class="shade"></div><span class="play">▶</span></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/yt-sk6j7_VFhSc.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+            <span class="play">▶</span>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Jun 2023</span>
+              <time class="date" datetime="2023-06">Jun 2023</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.youtube.com/watch?v=sk6j7_VFhSc" target="_blank" rel="noopener noreferrer">Streamlined Troubleshooting in Kubernetes</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.youtube.com/watch?v=sk6j7_VFhSc" target="_blank" rel="noopener noreferrer">Streamlined Troubleshooting in Kubernetes</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Cloud Native Zürich · Zürich</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A practical workflow for debugging workloads in Kubernetes without losing your mind - or your weekend.</p>
-              <div class="actions"><a class="btn sm" href="https://www.youtube.com/watch?v=sk6j7_VFhSc" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=sk6j7_VFhSc" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="oss" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="oss">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/oss-nixfiles.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/oss-nixfiles.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">oss</span>
-              <span class="date">May 2023</span>
+              <time class="date" datetime="2023-05">May 2023</time>
               <span class="sep">·</span>
               <span class="meta">Nix</span>
             </div>
-            <h2><a href="https://github.com/cloudlena/nixfiles" target="_blank" rel="noopener noreferrer">nixfiles - Personal Nix Configuration</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://github.com/cloudlena/nixfiles" target="_blank" rel="noopener noreferrer">nixfiles - Personal Nix Configuration</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ github.com/cloudlena/nixfiles</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">My declarative, reproducible machine setup in Nix - the config behind the 'how my laptop became declarative' talk.</p>
-              <div class="actions"><a class="btn sm" href="https://github.com/cloudlena/nixfiles" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://github.com/cloudlena/nixfiles" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/golang-bern-2022.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/golang-bern-2022.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Nov 2022</span>
+              <time class="date" datetime="2022-11">Nov 2022</time>
               <span class="sep">·</span>
               <span class="meta">meetup talk</span>
             </div>
-            <h2><a href="https://www.linkedin.com/feed/update/urn:li:activity:7003057535792390144" target="_blank" rel="noopener noreferrer">Glorious Terminal UIs with charm.sh</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7003057535792390144" target="_blank" rel="noopener noreferrer">Glorious Terminal UIs with charm.sh</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Golang Bern · Puzzle ITC · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Building beautiful terminal UIs in Go using the charm.sh library suite.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/feed/update/urn:li:activity:7003057535792390144" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/feed/update/urn:li:activity:7003057535792390144" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/slacon-2022.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/slacon-2022.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Oct 2022</span>
+              <time class="date" datetime="2022-10">Oct 2022</time>
               <span class="sep">·</span>
               <span class="meta">conference talk</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/lena-fuhrimann_serverless-activity-6987723173920133120-1A6_" target="_blank" rel="noopener noreferrer">Level Up Your Serverless Game</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/lena-fuhrimann_serverless-activity-6987723173920133120-1A6_" target="_blank" rel="noopener noreferrer">Level Up Your Serverless Game</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Serverless Architecture Conference · Berlin</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Playing through the ten levels of writing and deploying serverless apps - the challenges teams hit, and the best practices that get you past them.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/lena-fuhrimann_serverless-activity-6987723173920133120-1A6_" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/lena-fuhrimann_serverless-activity-6987723173920133120-1A6_" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-api-contracts.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-api-contracts.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Oct 2022</span>
+              <time class="date" datetime="2022-10">Oct 2022</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/api-contract-definitions" target="_blank" rel="noopener noreferrer">API Contract Definitions</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/api-contract-definitions" target="_blank" rel="noopener noreferrer">API Contract Definitions</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Technologies for defining service contracts - OpenAPI, GraphQL and gRPC - and keeping specification and implementation in sync.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/api-contract-definitions" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/api-contract-definitions" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-gitops.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-gitops.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">May 2022</span>
+              <time class="date" datetime="2022-05">May 2022</time>
               <span class="sep">·</span>
               <span class="meta">article · with Mathis Kretz</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/gitops" target="_blank" rel="noopener noreferrer">GitOps</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/gitops" target="_blank" rel="noopener noreferrer">GitOps</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Combining Git and Infrastructure as Code to implement GitOps for both apps and infra - Argo CD for Kubernetes, Terraform for infrastructure.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/gitops" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/gitops" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/be-like-grace-2021.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/be-like-grace-2021.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Dec 2021</span>
+              <time class="date" datetime="2021-12">Dec 2021</time>
               <span class="sep">·</span>
               <span class="meta">interview</span>
             </div>
-            <h2><a href="https://belikegrace.ch/be-like-lena/" target="_blank" rel="noopener noreferrer">Be Like… Lena</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://belikegrace.ch/be-like-lena/" target="_blank" rel="noopener noreferrer">Be Like… Lena</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ belikegrace.ch</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A profile and interview about my path into cloud software architecture, co-founding bespinian, and the intersection of technical expertise and creativity.</p>
-              <div class="actions"><a class="btn sm" href="https://belikegrace.ch/be-like-lena/" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://belikegrace.ch/be-like-lena/" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-infrastructure-as-code.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-infrastructure-as-code.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Dec 2021</span>
+              <time class="date" datetime="2021-12">Dec 2021</time>
               <span class="sep">·</span>
               <span class="meta">article · with Mathis Kretz</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/infrastructure-as-code" target="_blank" rel="noopener noreferrer">Infrastructure as Code</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/infrastructure-as-code" target="_blank" rel="noopener noreferrer">Infrastructure as Code</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">IaC principles and declarative infrastructure with Terraform, Packer and CloudFormation - versioning, testing and automation.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/infrastructure-as-code" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/infrastructure-as-code" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-git.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-git.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Oct 2021</span>
+              <time class="date" datetime="2021-10">Oct 2021</time>
               <span class="sep">·</span>
               <span class="meta">article · with Mathis Kretz</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/git-the-important-parts" target="_blank" rel="noopener noreferrer">Git - The Important Parts</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/git-the-important-parts" target="_blank" rel="noopener noreferrer">Git - The Important Parts</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Git best practices for teams - commit messages, Gitflow vs GitHub Flow, pull requests and hooks to enforce conventions.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/git-the-important-parts" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/git-the-important-parts" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="talk" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="talk">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/serverless-workshop-2021.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/serverless-workshop-2021.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">talk</span>
-              <span class="date">Sep 2021</span>
+              <time class="date" datetime="2021-09">Sep 2021</time>
               <span class="sep">·</span>
               <span class="meta">workshop · with Gabriel Koch &amp; Mathis Kretz</span>
             </div>
-            <h2><a href="https://www.linkedin.com/posts/lena-fuhrimann_our-serverless-workshop-with-lena-fuhrimann-activity-6846787142279036928-vjxG" target="_blank" rel="noopener noreferrer">Serverless Workshop</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://www.linkedin.com/posts/lena-fuhrimann_our-serverless-workshop-with-lena-fuhrimann-activity-6846787142279036928-vjxG" target="_blank" rel="noopener noreferrer">Serverless Workshop</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Swiss Cloud Native Day · Bern</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Hands-on serverless workshop at Swiss Cloud Native Day, co-facilitated with Gabriel Koch and Mathis Kretz.</p>
-              <div class="actions"><a class="btn sm" href="https://www.linkedin.com/posts/lena-fuhrimann_our-serverless-workshop-with-lena-fuhrimann-activity-6846787142279036928-vjxG" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.linkedin.com/posts/lena-fuhrimann_our-serverless-workshop-with-lena-fuhrimann-activity-6846787142279036928-vjxG" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-arch-linux.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-arch-linux.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Mar 2021</span>
+              <time class="date" datetime="2021-03">Mar 2021</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/installing-arch-linux-on-uefi-with-full-disk-encryption" target="_blank" rel="noopener noreferrer">Installing Arch Linux on UEFI With Full Disk Encryption</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/installing-arch-linux-on-uefi-with-full-disk-encryption" target="_blank" rel="noopener noreferrer">Installing Arch Linux on UEFI With Full Disk Encryption</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A concise step-by-step guide to installing Arch Linux on UEFI systems with LUKS full-disk encryption.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/installing-arch-linux-on-uefi-with-full-disk-encryption" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/installing-arch-linux-on-uefi-with-full-disk-encryption" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-vim.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-vim.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Jul 2020</span>
+              <time class="date" datetime="2020-07">Jul 2020</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/efficient-navigation-in-vim" target="_blank" rel="noopener noreferrer">Efficient Navigation in Vim</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/efficient-navigation-in-vim" target="_blank" rel="noopener noreferrer">Efficient Navigation in Vim</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Moving around Vim efficiently - movement keys, search techniques and a few plugins that boost your editing speed.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/efficient-navigation-in-vim" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/efficient-navigation-in-vim" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-crypto-bot.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-crypto-bot.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Dec 2017</span>
+              <time class="date" datetime="2017-12">Dec 2017</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/run-a-crypto-trading-bot-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run a Crypto Trading Bot on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/run-a-crypto-trading-bot-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run a Crypto Trading Bot on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Deploying Zenbot, an open-source cryptocurrency trading bot, to Cloud Foundry to automate trading strategies on platforms like GDAX.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/run-a-crypto-trading-bot-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/run-a-crypto-trading-bot-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-wordpress.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-wordpress.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Aug 2017</span>
+              <time class="date" datetime="2017-08">Aug 2017</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/run-wordpress-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run WordPress on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/run-wordpress-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run WordPress on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Deploying WordPress on Cloud Foundry with externalized S3 file storage to handle media uploads in a cloud-native way.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/run-wordpress-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/run-wordpress-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-docker-registry.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-docker-registry.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Aug 2017</span>
+              <time class="date" datetime="2017-08">Aug 2017</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/run-docker-registry-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run Docker Registry on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/run-docker-registry-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run Docker Registry on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A private Docker Registry on Cloud Foundry using S3 for storage and Redis for caching to securely manage your container images.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/run-docker-registry-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/run-docker-registry-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-ghost.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-ghost.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Jul 2017</span>
+              <time class="date" datetime="2017-07">Jul 2017</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/run-ghost-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run Ghost on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/run-ghost-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run Ghost on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Deploying Ghost, a modern Node.js blogging platform, on Cloud Foundry with MariaDB and optional S3 storage for media files.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/run-ghost-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/run-ghost-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-docker-dev.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-docker-dev.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Jun 2017</span>
+              <time class="date" datetime="2017-06">Jun 2017</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/docker-for-local-development" target="_blank" rel="noopener noreferrer">Docker for Local Development</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/docker-for-local-development" target="_blank" rel="noopener noreferrer">Docker for Local Development</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Using Docker to spin up and tear down backend services for local development - keeping your machine clean and your workflows efficient.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/docker-for-local-development" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/docker-for-local-development" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="oss" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="oss">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/oss-clong.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/oss-clong.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">oss</span>
-              <span class="date">Apr 2017</span>
+              <time class="date" datetime="2017-04">Apr 2017</time>
               <span class="sep">·</span>
               <span class="meta">Go · WebSocket</span>
             </div>
-            <h2><a href="https://github.com/cloudlena/clong" target="_blank" rel="noopener noreferrer">clong - A Fun Multiplayer Game</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://github.com/cloudlena/clong" target="_blank" rel="noopener noreferrer">clong - A Fun Multiplayer Game</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ github.com/cloudlena/clong</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A fun multiplayer game: players swipe on their phones to launch balls at targets on a shared big screen, with a live scoreboard.</p>
-              <div class="actions"><a class="btn sm" href="https://github.com/cloudlena/clong" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://github.com/cloudlena/clong" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-s3-buckets.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-s3-buckets.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Mar 2017</span>
+              <time class="date" datetime="2017-03">Mar 2017</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/manage-buckets-on-cloud-foundry-s3-services" target="_blank" rel="noopener noreferrer">Manage Buckets on Cloud Foundry S3 Services</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/manage-buckets-on-cloud-foundry-s3-services" target="_blank" rel="noopener noreferrer">Manage Buckets on Cloud Foundry S3 Services</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Creating and managing S3 buckets on Cloud Foundry using s3cmd or the open-source S3 Manager application.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/manage-buckets-on-cloud-foundry-s3-services" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/manage-buckets-on-cloud-foundry-s3-services" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-blue-green.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-blue-green.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Dec 2016</span>
+              <time class="date" datetime="2016-12">Dec 2016</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/blue-green-deployment-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Blue Green Deployment on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/blue-green-deployment-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Blue Green Deployment on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Zero-downtime updates and safe rollbacks on Cloud Foundry using a simple shell script.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/blue-green-deployment-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/blue-green-deployment-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="oss" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="oss">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/oss-s3manager.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/oss-s3manager.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">oss</span>
-              <span class="date">Dec 2016</span>
+              <time class="date" datetime="2016-12">Dec 2016</time>
               <span class="sep">·</span>
               <span class="meta">1k ★ · Go</span>
             </div>
-            <h2><a href="https://github.com/cloudlena/s3manager" target="_blank" rel="noopener noreferrer">s3manager - A Web GUI for Your S3 Buckets</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://github.com/cloudlena/s3manager" target="_blank" rel="noopener noreferrer">s3manager - A Web GUI for Your S3 Buckets</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ github.com/cloudlena/s3manager</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">A web GUI written in Go to manage S3 buckets from any provider - list, upload, download and delete objects. Runs as a tiny container, deploys anywhere.</p>
-              <div class="actions"><a class="btn sm" href="https://github.com/cloudlena/s3manager" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://github.com/cloudlena/s3manager" target="_blank" rel="noopener noreferrer" tabindex="-1">View on GitHub ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-piwik.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-piwik.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Nov 2016</span>
+              <time class="date" datetime="2016-11">Nov 2016</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/run-piwik-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run Piwik on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/run-piwik-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run Piwik on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Deploying Piwik, an open-source analytics platform, on Cloud Foundry as a self-hosted alternative to Google Analytics.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/run-piwik-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/run-piwik-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-frontend-env.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-frontend-env.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Nov 2016</span>
+              <time class="date" datetime="2016-11">Nov 2016</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/configure-front-end-apps-with-environment-variables-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Configure Front End Apps With Environment Variables on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/configure-front-end-apps-with-environment-variables-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Configure Front End Apps With Environment Variables on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Configuring static front-end apps on Cloud Foundry via environment variables exposed through an nginx HTTP endpoint.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/configure-front-end-apps-with-environment-variables-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/configure-front-end-apps-with-environment-variables-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-route-services.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-route-services.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Oct 2016</span>
+              <time class="date" datetime="2016-10">Oct 2016</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/cloud-foundry-route-services" target="_blank" rel="noopener noreferrer">Cloud Foundry Route Services</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/cloud-foundry-route-services" target="_blank" rel="noopener noreferrer">Cloud Foundry Route Services</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Using Route Services to add authentication, rate limiting or logging at the route level before requests reach your app.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/cloud-foundry-route-services" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/cloud-foundry-route-services" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-observables.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-observables.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Mar 2016</span>
+              <time class="date" datetime="2016-03">Mar 2016</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/observables-with-angular-and-feathers" target="_blank" rel="noopener noreferrer">Observables With Angular and Feathers</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/observables-with-angular-and-feathers" target="_blank" rel="noopener noreferrer">Observables With Angular and Feathers</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Angular services that consume Feathers WebSocket APIs using RxJS Observables for real-time, reactive data streams.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/observables-with-angular-and-feathers" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/observables-with-angular-and-feathers" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
-        <article class="item" data-type="post" aria-expanded="false" style="transition-delay:168ms">
+        <article class="item" data-type="post">
           <div class="marker" aria-hidden="true"></div>
-          <div class="poster r169" aria-hidden="true"><img src="images/blog-cicd.webp" alt="" loading="lazy"><div class="shade"></div></div>
+          <div class="poster" aria-hidden="true">
+            <img src="images/blog-cicd.webp" alt="" loading="lazy" />
+            <div class="shade"></div>
+          </div>
           <div class="body">
             <div class="metarow">
               <span class="badge">post</span>
-              <span class="date">Feb 2016</span>
+              <time class="date" datetime="2016-02">Feb 2016</time>
               <span class="sep">·</span>
               <span class="meta">article</span>
             </div>
-            <h2><a href="https://bespinian.io/en/blog/run-a-cicd-server-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run a CI/CD Server on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h2>
+            <h3><a href="https://bespinian.io/en/blog/run-a-cicd-server-on-cloud-foundry" target="_blank" rel="noopener noreferrer">Run a CI/CD Server on Cloud Foundry</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ bespinian.io/blog</div>
-            <div class="reveal" aria-hidden="true"><div>
+            <div class="reveal"><div>
               <p class="desc">Deploying Strider, an open-source CI/CD server, on Cloud Foundry to test, build and deploy your apps on every git push.</p>
-              <div class="actions"><a class="btn sm" href="https://bespinian.io/en/blog/run-a-cicd-server-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://bespinian.io/en/blog/run-a-cicd-server-on-cloud-foundry" target="_blank" rel="noopener noreferrer" tabindex="-1">Read article ↗</a></div>
             </div></div>
           </div>
         </article>
       </div>
       <div class="empty" id="empty" hidden>
-        <span class="pr">$</span> no matches for "<span class="acc" id="empty-q"></span>". <a href="#" class="acc" id="reset-lnk">reset →</a>
+        <span class="pr">$</span> no matches for "<span class="acc" id="empty-q"></span>". <button type="button" class="acc" id="reset-btn">reset →</button>
       </div>
     </main>
 
@@ -2103,7 +2312,7 @@
       <div class="row">
         <span class="pr">$</span> <span>exit</span>
         <span class="faint">·</span>
-        <span>© <span id="year"></span> Lena Fuhrimann</span>
+        <span>© Lena Fuhrimann</span>
       </div>
       <div class="meta">
         built in the terminal · all entries link out to the original source
@@ -2111,17 +2320,37 @@
     </footer>
 
     <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-
       const items = Array.from(document.querySelectorAll("#list .item"));
       const emptyState = document.getElementById("empty");
       const emptyQ = document.getElementById("empty-q");
-      const resline = document.getElementById("resline");
+      const resCount = document.getElementById("res-count");
+      const resNoun = document.getElementById("res-noun");
+      const resType = document.getElementById("res-type");
+      const resQuery = document.getElementById("res-query");
       const searchEl = document.getElementById("search");
-      const grepWrap = document.getElementById("grep-wrap");
+
+      // search only what the entry is about - not the hidden CTA label
+      const haystacks = new Map(
+        items.map((item) => [
+          item,
+          [".metarow", "h3", ".where", ".desc"]
+            .map((sel) => item.querySelector(sel)?.textContent ?? "")
+            .join(" ")
+            .toLowerCase(),
+        ]),
+      );
 
       let filter = "all",
         query = "";
+
+      // tab counts
+      const counts = { all: items.length };
+      items.forEach((i) => {
+        counts[i.dataset.type] = (counts[i.dataset.type] || 0) + 1;
+      });
+      document.querySelectorAll(".tab").forEach((b) => {
+        b.querySelector(".ct").textContent = counts[b.dataset.filter] || 0;
+      });
 
       const io = new IntersectionObserver(
         (entries) => {
@@ -2136,33 +2365,27 @@
       );
       items.forEach((el) => io.observe(el));
 
-      function esc(s) {
-        return String(s)
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;");
-      }
-
       function applyFilters() {
         const q = query.trim().toLowerCase();
         let shown = 0;
         items.forEach((item) => {
           const matches =
             (filter === "all" || item.dataset.type === filter) &&
-            (!q || item.textContent.toLowerCase().includes(q));
-          item.style.display = matches ? "" : "none";
+            (!q || haystacks.get(item).includes(q));
+          item.hidden = !matches;
           if (matches) shown++;
         });
 
-        let r = `<span class="pr">›</span> <b>${shown}</b> ${shown === 1 ? "entry" : "entries"}`;
-        if (filter !== "all") r += ` · type=<b>${filter}</b>`;
-        if (query) r += ` · grep=<b>"${esc(query)}"</b>`;
-        r += " · sorted by date desc";
-        resline.innerHTML = r;
+        resCount.textContent = shown;
+        resNoun.textContent = shown === 1 ? "entry" : "entries";
+        resType.hidden = filter === "all";
+        resType.querySelector("b").textContent = filter;
+        const shownQ = query.trim();
+        resQuery.hidden = !shownQ;
+        resQuery.querySelector("b").textContent = `"${shownQ}"`;
 
         emptyState.hidden = shown !== 0;
-        if (shown === 0) emptyQ.textContent = query;
+        if (shown === 0) emptyQ.textContent = shownQ;
       }
 
       function setFilter(f) {
@@ -2175,12 +2398,9 @@
         applyFilters();
       }
 
-      function reset() {
+      function clearQuery() {
         query = "";
-        filter = "all";
         searchEl.value = "";
-        grepWrap.classList.remove("has-q");
-        setFilter("all");
       }
 
       // ---- wire up ----
@@ -2194,95 +2414,43 @@
 
       searchEl.addEventListener("input", (e) => {
         query = e.target.value;
-        grepWrap.classList.toggle("has-q", !!query);
         applyFilters();
       });
 
       document.getElementById("clr-btn").addEventListener("click", () => {
-        query = "";
-        searchEl.value = "";
-        grepWrap.classList.remove("has-q");
+        clearQuery();
         applyFilters();
       });
 
-      document.getElementById("reset-lnk").addEventListener("click", (e) => {
-        e.preventDefault();
-        reset();
+      document.getElementById("reset-btn").addEventListener("click", () => {
+        clearQuery();
+        setFilter("all");
       });
 
       window.addEventListener("keydown", (e) => {
-        if (e.key === "/" && document.activeElement !== searchEl) {
+        if (
+          e.key === "/" &&
+          !e.ctrlKey &&
+          !e.metaKey &&
+          !e.altKey &&
+          document.activeElement !== searchEl
+        ) {
           e.preventDefault();
           searchEl.focus();
         } else if (e.key === "Escape" && document.activeElement === searchEl) {
-          query = "";
-          searchEl.value = "";
-          grepWrap.classList.remove("has-q");
+          clearQuery();
           searchEl.blur();
           applyFilters();
         }
       });
 
-      function setRevealA11y(item, visible) {
-        const reveal = item.querySelector(".reveal");
-        if (!reveal) return;
-        reveal.setAttribute("aria-hidden", visible ? "false" : "true");
-        reveal
-          .querySelectorAll("a, button, input, select, textarea, [tabindex]")
-          .forEach((el) => {
-            if (visible) el.removeAttribute("tabindex");
-            else el.setAttribute("tabindex", "-1");
-          });
-      }
-
-      function toggleItem(item) {
-        item.classList.toggle("open");
-        const open = item.classList.contains("open");
-        item.setAttribute("aria-expanded", open ? "true" : "false");
-        setRevealA11y(item, open);
-      }
-
+      // Clicking a card toggles its description on touch devices (hover and
+      // focus reveal it via CSS). This is purely visual: the description is
+      // always exposed to assistive tech, and the CTA button duplicates the
+      // title link, so it stays aria-hidden and out of the tab order.
       document.getElementById("list").addEventListener("click", (e) => {
         const item = e.target.closest(".item");
-        if (!item || e.target.closest("a")) return;
-        toggleItem(item);
-      });
-
-      // hover also visually reveals .reveal (see CSS); keep it in sync for a11y
-      document.getElementById("list").addEventListener(
-        "mouseenter",
-        (e) => {
-          const item = e.target.closest(".item");
-          if (item) setRevealA11y(item, true);
-        },
-        true,
-      );
-
-      document.getElementById("list").addEventListener(
-        "mouseleave",
-        (e) => {
-          const item = e.target.closest(".item");
-          if (item && !item.classList.contains("open"))
-            setRevealA11y(item, false);
-        },
-        true,
-      );
-
-      // keyboard focus also visually reveals .reveal (see :focus-within in CSS);
-      // keep it in sync for a11y so tabbing in makes the CTA reachable
-      document.getElementById("list").addEventListener("focusin", (e) => {
-        const item = e.target.closest(".item");
-        if (item) setRevealA11y(item, true);
-      });
-
-      document.getElementById("list").addEventListener("focusout", (e) => {
-        const item = e.target.closest(".item");
-        if (
-          item &&
-          !item.classList.contains("open") &&
-          !item.contains(e.relatedTarget)
-        )
-          setRevealA11y(item, false);
+        if (item && !e.target.closest("a")) item.classList.toggle("open");
       });
     </script>
   </body>

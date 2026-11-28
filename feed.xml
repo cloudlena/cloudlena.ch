@@ -2,9 +2,9 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Lena Fuhrimann - Talks, Podcasts &amp; Writing</title>
-    <link>https://cloudlena.ch</link>
+    <link>https://cloudlena.ch/</link>
     <atom:link href="https://cloudlena.ch/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Conference talks, podcast appearances, articles and open source from Lena Fuhrimann - cloud engineer, founder of bespinian, and public speaker on cloud-native, DevOps and Kubernetes topics.</description>
+    <description>Conference talks, podcast appearances, articles and open source from Lena Fuhrimann - cloud engineer, founder of bespinian, and public speaker on private LLMs, digital sovereignty, Kubernetes and platform engineering.</description>
     <language>en</language>
     <lastBuildDate>Sun, 01 Nov 2026 00:00:00 GMT</lastBuildDate>
     <item>
@@ -13,7 +13,7 @@
       <guid isPermaLink="true">https://www.agenticdays.com/session/1243898-a-practical-guide-to-fast-and-private-llms</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
       <category>Conference talk</category>
-      <description>A whirlwind tour of rolling your own AI - practical tips and tools for hobbyists and teams who want to run their own LLMs in a private and sustainable setup. Covers choosing the right model architecture, optimizing it, picking hardware, and putting together a software stack with tools like llama.cpp, Ollama and vLLM. (Agentic Engineering Days 2026 · Zurich)</description>
+      <description>A whirlwind tour of rolling your own AI - practical tips and tools for hobbyists and teams who want to run their own LLMs in a private and sustainable setup. Covers choosing the right model architecture, optimizing it, picking hardware, and putting together a software stack with tools like llama.cpp, Ollama and vLLM. (Agentic Engineering Days 2026 · Zürich)</description>
     </item>
     <item>
       <title>A Practical Guide to Fast and Sustainable LLMs</title>
@@ -157,7 +157,7 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=LUtaXaMs1zA</guid>
       <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
       <category>Conference talk</category>
-      <description>From the December 2025 Kubernetes Community Days Suisse Romande at CERN - how to host LLMs on Kubernetes to keep data under your control. (KCD Suisse Romande · Genève, CERN · Genève)</description>
+      <description>From the December 2025 Kubernetes Community Days Suisse Romande at CERN - how to host LLMs on Kubernetes to keep data under your control. (KCD Suisse Romande · CERN · Genève)</description>
     </item>
     <item>
       <title>Panel: Kubernetes for AI or AI for Kubernetes</title>
@@ -165,7 +165,7 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=IidP7UgWPc8</guid>
       <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
       <category>Conference talk</category>
-      <description>Panel discussion at Kubernetes Community Days Suisse Romande - exploring whether Kubernetes is the right platform for AI workloads, and how AI might change the way we operate Kubernetes. (KCD Suisse Romande · Genève, CERN · Genève)</description>
+      <description>Panel discussion at Kubernetes Community Days Suisse Romande - exploring whether Kubernetes is the right platform for AI workloads, and how AI might change the way we operate Kubernetes. (KCD Suisse Romande · CERN · Genève)</description>
     </item>
     <item>
       <title>Level Up Your Serverless Game</title>
