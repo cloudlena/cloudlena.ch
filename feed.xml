@@ -6,7 +6,15 @@
     <atom:link href="https://cloudlena.ch/feed.xml" rel="self" type="application/rss+xml" />
     <description>Conference talks, podcast appearances, articles and open source from Lena Fuhrimann - cloud engineer, founder of bespinian, and public speaker on private LLMs, digital sovereignty, Kubernetes and platform engineering.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 01 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Supply Chain Security in the Age of AI</title>
+      <link>https://www.meetup.com/ninetechtalk/events/315396770</link>
+      <guid isPermaLink="true">https://www.meetup.com/ninetechtalk/events/315396770</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Conference talk</category>
+      <description>How AI changes the software supply chain and what it takes to keep it secure. Uses keera.ch as an example to showcase modern supply chain security and how to increase a project's SLSA level. (Nine TechTalk #30 · Zürich)</description>
+    </item>
     <item>
       <title>A Practical Guide to Fast and Private LLMs</title>
       <link>https://www.agenticdays.com/watch/1243898-a-practical-guide-to-fast-and-private-llms</link>
