@@ -32,7 +32,7 @@ GitHub Pages serves the file directly from `index.html` at the root URL.
 
 Add a new `<article class="item">` block directly inside `<div class="list" id="list">` in `index.html`. Entries are listed in plain document order with no sorting — insert the new block at the position matching its date, don't just append, and keep the list in date-descending order.
 
-Template (fill in the placeholders, drop the poster `<span class="play">` if the URL isn't a `youtube.com` link):
+Template (fill in the placeholders, drop the poster `<span class="play">` if the URL doesn't point to a video recording, e.g. on `youtube.com` or a conference's own video page):
 
 ```html
 <article class="item" data-type="TYPE">
@@ -41,7 +41,7 @@ Template (fill in the placeholders, drop the poster `<span class="play">` if the
     <img src="images/THUMB.webp" alt="" loading="lazy" />
     <div class="shade"></div>
     <span class="play">▶</span>
-    <!-- ▶ for talk, ♪ for podcast; omit <span class="play"> entirely for post/oss or non-YouTube links -->
+    <!-- ▶ for talk, ♪ for podcast; omit <span class="play"> entirely for post/oss or links that aren't video recordings -->
   </div>
   <div class="body">
     <div class="metarow">
@@ -62,7 +62,7 @@ Template (fill in the placeholders, drop the poster `<span class="play">` if the
 
 - `TYPE` / `LABEL` (same value, lowercase): `talk`, `podcast`, `post`, or `oss`.
 - `THUMB`: a locally downloaded thumbnail in `images/` (e.g. `yt-<videoId>` for YouTube). Every entry needs one — there's no text-only poster variant.
-- `ACTION`: for `youtube.com` URLs use "▶&nbsp; Watch on YouTube" (talk) or "Listen / watch" (podcast); otherwise "View talk" (talk), "View episode" (podcast), "Read article" (post), "View on GitHub" (oss).
+- `ACTION`: for `youtube.com` URLs use "▶&nbsp; Watch on YouTube" (talk) or "Listen / watch" (podcast); for a talk recording hosted elsewhere (e.g. a conference's own video page) use "▶&nbsp; Watch recording"; otherwise "View talk" (talk), "View episode" (podcast), "Read article" (post), "View on GitHub" (oss).
 - The `.marker` div stays empty — its number is generated automatically by a CSS counter, so entries never need renumbering.
 - The tab counts and the results line are computed by JS on load — no numbers to bump.
 - `datetime` on the `<time>` is the same month in `YYYY-MM` form (e.g. `2026-11` for `Nov 2026`).
