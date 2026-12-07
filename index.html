@@ -5,6 +5,14 @@
     <script>
       document.documentElement.classList.add("js");
     </script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4NC2FC7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
@@ -51,7 +59,7 @@
         "@context": "https://schema.org",
         "@type": "ProfilePage",
         "url": "https://cloudlena.ch/",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-08",
         "mainEntity": {
           "@type": "Person",
           "@id": "https://cloudlena.ch/#person",
@@ -329,7 +337,6 @@
         font-weight: 700;
         letter-spacing: -0.02em;
         margin: 0;
-        color: var(--text);
         text-wrap: balance;
       }
       .hero h1 .caret {
@@ -608,14 +615,15 @@
       .item.open {
         border-color: var(--accent);
       }
-      .item .marker {
+      /* entry number - first grid column; the "/ ''" alt text keeps it
+         out of the accessibility tree */
+      .item::before {
+        content: counter(item-counter, decimal-leading-zero);
+        content: counter(item-counter, decimal-leading-zero) / "";
         color: var(--faint);
         font-size: 13px;
         padding-top: 2px;
         transition: color 0.16s ease;
-      }
-      .item .marker::before {
-        content: counter(item-counter, decimal-leading-zero);
       }
       .poster {
         position: relative;
@@ -637,7 +645,8 @@
         object-fit: cover;
         display: block;
       }
-      .poster .shade {
+      .poster::after {
+        content: "";
         position: absolute;
         inset: 0;
         background: rgba(13, 13, 20, 0.36);
@@ -697,7 +706,6 @@
         font-size: 18px;
         font-weight: 700;
         line-height: 1.3;
-        color: var(--text);
         text-wrap: balance;
         transition: color 0.16s ease;
       }
@@ -740,8 +748,6 @@
       .reveal .actions {
         margin-top: 12px;
         display: flex;
-        gap: 9px;
-        align-items: center;
       }
 
       /* ---------- footer ---------- */
@@ -814,7 +820,7 @@
           gap: 12px;
           padding: 14px;
         }
-        .item .marker {
+        .item::before {
           display: none;
         }
         .poster {
@@ -841,10 +847,10 @@
           box-shadow: 0 16px 38px -20px var(--glow);
           background: var(--panel-2);
         }
-        .item:hover .marker {
+        .item:hover::before {
           color: var(--accent);
         }
-        .item:hover .poster .shade {
+        .item:hover .poster::after {
           opacity: 1;
         }
         .item:hover .poster .play {
@@ -889,10 +895,10 @@
       <div class="loc">Bern, Switzerland · engineering since 2012</div>
       <p class="bio">
         Founder of bespinian. I help teams run fast, private LLMs on their own
-        infrastructure and ship faster on Kubernetes - and I've shared what I
-        learn in 30+ talks at conferences and meetups across Switzerland and
-        Germany, from DINAcon and Swiss Software Festival to KCD Suisse Romande
-        at CERN.
+        infrastructure with Keera and ship faster on Kubernetes - and I've
+        shared what I learn in 30+ talks at conferences and meetups across
+        Switzerland and Germany, from DINAcon and Swiss Software Festival to KCD
+        Suisse Romande at CERN.
       </p>
       <p class="topics">
         <span class="pr">#</span> talks on: private &amp; local LLMs · digital
@@ -926,6 +932,9 @@
           target="_blank"
           rel="noopener noreferrer"
           ><span class="g">↗</span>bespinian</a
+        >
+        <a href="https://keera.ch" target="_blank" rel="noopener noreferrer"
+          ><span class="g">↗</span>keera</a
         >
         <a href="mailto:cloudlena.ma2jp@simplelogin.com"
           ><span class="g">@</span>email</a
@@ -988,10 +997,9 @@
       </div>
       <div class="list" id="list">
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
-            <img src="images/nine-techtalk-30.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
+            <img src="images/yt-7QdYdtbeehU.webp" alt="" loading="lazy" />
+            <span class="play">▶</span>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1000,19 +1008,17 @@
               <span class="sep">·</span>
               <span class="meta">tech talk</span>
             </div>
-            <h3><a href="https://www.meetup.com/ninetechtalk/events/315396770" target="_blank" rel="noopener noreferrer">Supply Chain Security in the Age of AI</a><span class="arr" aria-hidden="true">↗</span></h3>
+            <h3><a href="https://www.youtube.com/watch?v=7QdYdtbeehU" target="_blank" rel="noopener noreferrer">Supply Chain Security in the Age of AI</a><span class="arr" aria-hidden="true">↗</span></h3>
             <div class="where">@ Nine TechTalk #30 · Zürich</div>
             <div class="reveal"><div>
               <p class="desc">How AI changes the software supply chain and what it takes to keep it secure. Uses keera.ch as an example to showcase modern supply chain security and how to increase a project's SLSA level.</p>
-              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.meetup.com/ninetechtalk/events/315396770" target="_blank" rel="noopener noreferrer" tabindex="-1">View talk ↗</a></div>
+              <div class="actions" aria-hidden="true"><a class="btn sm" href="https://www.youtube.com/watch?v=7QdYdtbeehU" target="_blank" rel="noopener noreferrer" tabindex="-1">▶&nbsp; Watch on YouTube ↗</a></div>
             </div></div>
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/agentic-days-2026-video.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1031,10 +1037,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-4gkb738vo_w.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1053,10 +1057,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/women-leadership-unibe-2026.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1074,10 +1076,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/go-meetup-bern-2026.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1095,10 +1095,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/xelon-2026.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1116,10 +1114,8 @@
           </div>
         </article>
         <article class="item" data-type="oss">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/oss-keera-chat.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1137,10 +1133,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/cudos-2026.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1158,10 +1152,8 @@
           </div>
         </article>
         <article class="item" data-type="oss">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/oss-keera-gateway.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1179,10 +1171,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/chaostreff-bern-2026.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1200,10 +1190,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-GXBMPaINcR4.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1222,10 +1210,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-PlD-uIW3M3o.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1244,10 +1230,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/ssf-2026.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1265,10 +1249,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-MQDw05sokZk.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1287,10 +1269,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/osaic-2026.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1308,10 +1288,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/netzwoche-2026.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1329,10 +1307,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-a4Rj04nmuO4.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1351,10 +1327,8 @@
           </div>
         </article>
         <article class="item" data-type="podcast">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-FD-8QWGV7Fs.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">♪</span>
           </div>
           <div class="body">
@@ -1373,10 +1347,8 @@
           </div>
         </article>
         <article class="item" data-type="podcast">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-hldUjs4FPQQ.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">♪</span>
           </div>
           <div class="body">
@@ -1395,10 +1367,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-LUtaXaMs1zA.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1417,10 +1387,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-IidP7UgWPc8.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1439,10 +1407,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/ost-2025.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1460,10 +1426,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-tough-applications.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1481,10 +1445,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/dmb-2025.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1502,10 +1464,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-llms-on-kubernetes.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1523,10 +1483,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-serverless-game.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1544,10 +1502,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-6qLR_8a4tkw.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1566,10 +1522,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/ssf-2025.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1587,10 +1541,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-kSzeBRlY7_I.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1609,10 +1561,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/scsd-2025.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1630,10 +1580,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-Hf0eBEEL0Lk.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1652,10 +1600,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/cloud-native-berlin-2024.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1673,10 +1619,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/rust-meetup-2024.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1694,10 +1638,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/devops-basel-2024.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1715,10 +1657,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/barnerjs-2024.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1736,10 +1676,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/cloudnatives-zurich-2023.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1757,10 +1695,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/slacon-2023.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1778,10 +1714,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/yt-sk6j7_VFhSc.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
             <span class="play">▶</span>
           </div>
           <div class="body">
@@ -1800,10 +1734,8 @@
           </div>
         </article>
         <article class="item" data-type="oss">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/oss-nixfiles.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1821,10 +1753,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/golang-bern-2022.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1842,10 +1772,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/slacon-2022.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1863,10 +1791,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-api-contracts.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1884,10 +1810,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-gitops.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1905,10 +1829,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/be-like-grace-2021.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1926,10 +1848,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-infrastructure-as-code.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1947,10 +1867,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-git.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1968,10 +1886,8 @@
           </div>
         </article>
         <article class="item" data-type="talk">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/serverless-workshop-2021.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -1989,10 +1905,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-arch-linux.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2010,10 +1924,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-vim.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2031,10 +1943,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-crypto-bot.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2052,10 +1962,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-wordpress.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2073,10 +1981,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-docker-registry.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2094,10 +2000,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-ghost.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2115,10 +2019,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-docker-dev.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2136,10 +2038,8 @@
           </div>
         </article>
         <article class="item" data-type="oss">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/oss-clong.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2157,10 +2057,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-s3-buckets.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2178,10 +2076,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-blue-green.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2199,10 +2095,8 @@
           </div>
         </article>
         <article class="item" data-type="oss">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/oss-s3manager.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2220,10 +2114,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-piwik.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2241,10 +2133,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-frontend-env.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2262,10 +2152,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-route-services.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2283,10 +2171,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-observables.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2304,10 +2190,8 @@
           </div>
         </article>
         <article class="item" data-type="post">
-          <div class="marker" aria-hidden="true"></div>
           <div class="poster" aria-hidden="true">
             <img src="images/blog-cicd.webp" alt="" loading="lazy" />
-            <div class="shade"></div>
           </div>
           <div class="body">
             <div class="metarow">
@@ -2362,8 +2246,7 @@
         ]),
       );
 
-      let filter = "all",
-        query = "";
+      let filter = "all";
 
       // tab counts
       const counts = { all: items.length };
@@ -2388,7 +2271,8 @@
       items.forEach((el) => io.observe(el));
 
       function applyFilters() {
-        const q = query.trim().toLowerCase();
+        const shownQ = searchEl.value.trim();
+        const q = shownQ.toLowerCase();
         let shown = 0;
         items.forEach((item) => {
           const matches =
@@ -2402,7 +2286,6 @@
         resNoun.textContent = shown === 1 ? "entry" : "entries";
         resType.hidden = filter === "all";
         resType.querySelector("b").textContent = filter;
-        const shownQ = query.trim();
         resQuery.hidden = !shownQ;
         resQuery.querySelector("b").textContent = `"${shownQ}"`;
 
@@ -2420,11 +2303,6 @@
         applyFilters();
       }
 
-      function clearQuery() {
-        query = "";
-        searchEl.value = "";
-      }
-
       // ---- wire up ----
       applyFilters();
 
@@ -2434,18 +2312,15 @@
           b.addEventListener("click", () => setFilter(b.dataset.filter)),
         );
 
-      searchEl.addEventListener("input", (e) => {
-        query = e.target.value;
-        applyFilters();
-      });
+      searchEl.addEventListener("input", applyFilters);
 
       document.getElementById("clr-btn").addEventListener("click", () => {
-        clearQuery();
+        searchEl.value = "";
         applyFilters();
       });
 
       document.getElementById("reset-btn").addEventListener("click", () => {
-        clearQuery();
+        searchEl.value = "";
         setFilter("all");
       });
 
@@ -2460,7 +2335,7 @@
           e.preventDefault();
           searchEl.focus();
         } else if (e.key === "Escape" && document.activeElement === searchEl) {
-          clearQuery();
+          searchEl.value = "";
           searchEl.blur();
           applyFilters();
         }

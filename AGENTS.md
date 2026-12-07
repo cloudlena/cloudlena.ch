@@ -11,7 +11,7 @@ Personal speaker website for Lena Fuhrimann (cloudlena.ch), hosted on GitHub Pag
 `index.html` is a plain, self-contained HTML/CSS/JS file — no build step, no framework, no bundler. Open it directly in a browser.
 
 - **HTML**: Static structure — topbar, hero, controls (filter tabs + search input), feed container, footer. All feed entries are static `<article class="item">` markup directly in `#list` — the page is fully readable and crawlable with JavaScript disabled. The controls bar and results line only work with JS, so they're hidden without it (`html:not(.js)`).
-- **CSS**: Inlined in `<style>`. TokyoNight-inspired dark palette. Fira Code is self-hosted: a variable woff2 (latin subset, weights 300–700) in `fonts/`, preloaded and declared via `@font-face` (SIL OFL, license in `fonts/OFL.txt`). No third-party requests. The scroll-in fade animation is scoped under a `.js` class (added by an early inline script in `<head>`) so items stay visible by default when JS doesn't run.
+- **CSS**: Inlined in `<style>`. TokyoNight-inspired dark palette. Fira Code is self-hosted: a variable woff2 (latin subset, weights 300–700) in `fonts/`, preloaded and declared via `@font-face` (SIL OFL, license in `fonts/OFL.txt`). The only third-party request is the Google Tag Manager container (`GTM-P4NC2FC7`), loaded async at the top of `<head>`. The scroll-in fade animation is scoped under a `.js` class (added by an early inline script in `<head>`) so items stay visible by default when JS doesn't run.
 - **Data**: Lives directly in the static `<article class="item">` markup in `#list` — there is no JS array. See "Adding content" below for the per-entry template.
 - **JS**: A `<script>` block at the bottom of the file progressively enhances the static list — filter tabs, live search (matches each item's meta row, title, venue and description — not the CTA label), tab counts, IntersectionObserver for scroll-in animations, click-to-expand for the description reveal (hover/focus reveal is pure CSS), keyboard shortcuts (`/` focuses search, `Esc` clears). None of it is required to see or read the feed content.
 - **Accessibility**: Each entry's description is always exposed to assistive tech, even when visually collapsed. The CTA button inside `.reveal` duplicates the title link, so its `.actions` wrapper is permanently `aria-hidden` and the button has `tabindex="-1"` — no JS syncs these. Motion (smooth scroll, pulsing LED, blinking caret, fade-in) is disabled under `prefers-reduced-motion: reduce`.
@@ -26,7 +26,7 @@ Open `index.html` directly in a browser — no server needed. Chromium-based bro
 
 ## Deployment
 
-GitHub Pages serves the file directly from `index.html` at the root URL.
+GitHub Pages serves the file directly from `index.html` at the root URL. The deploy workflow copies the repo into `_site/` minus repo-only files (`.git`, `.github`, `AGENTS.md`, `README.md`, `LICENSE`) — exclude any new repo-only file there too.
 
 ## Adding content
 
@@ -36,10 +36,8 @@ Template (fill in the placeholders, drop the poster `<span class="play">` if the
 
 ```html
 <article class="item" data-type="TYPE">
-  <div class="marker" aria-hidden="true"></div>
   <div class="poster" aria-hidden="true">
     <img src="images/THUMB.webp" alt="" loading="lazy" />
-    <div class="shade"></div>
     <span class="play">▶</span>
     <!-- ▶ for talk, ♪ for podcast; omit <span class="play"> entirely for post/oss or links that aren't video recordings -->
   </div>
@@ -63,7 +61,7 @@ Template (fill in the placeholders, drop the poster `<span class="play">` if the
 - `TYPE` / `LABEL` (same value, lowercase): `talk`, `podcast`, `post`, or `oss`.
 - `THUMB`: a locally downloaded thumbnail in `images/` (e.g. `yt-<videoId>` for YouTube). Every entry needs one — there's no text-only poster variant.
 - `ACTION`: for `youtube.com` URLs use "▶&nbsp; Watch on YouTube" (talk) or "Listen / watch" (podcast); for a talk recording hosted elsewhere (e.g. a conference's own video page) use "▶&nbsp; Watch recording"; otherwise "View talk" (talk), "View episode" (podcast), "Read article" (post), "View on GitHub" (oss).
-- The `.marker` div stays empty — its number is generated automatically by a CSS counter, so entries never need renumbering.
+- Entry numbers are drawn by a CSS counter (`.item::before`), and the poster hover shade is `.poster::after` — no markup needed, and entries never need renumbering.
 - The tab counts and the results line are computed by JS on load — no numbers to bump.
 - `datetime` on the `<time>` is the same month in `YYYY-MM` form (e.g. `2026-11` for `Nov 2026`).
 - Escape `&`, `<`, `>`, `"` in any field that lands in an attribute or text (e.g. `&` → `&amp;`).

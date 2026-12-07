@@ -2,7 +2,7 @@
 
 > Bern-based cloud engineer, founder of bespinian, and conference speaker on private LLMs, digital sovereignty, Kubernetes and platform engineering. Has given 30+ talks at conferences and meetups across Switzerland and Germany.
 
-Lena Fuhrimann (online handle: cloudlena) has been an engineer since 2012 and is the founder of bespinian. Lena helps teams run fast, private LLMs on their own infrastructure and ship faster on Kubernetes, and gives talks in English and German.
+Lena Fuhrimann (online handle: cloudlena) has been an engineer since 2012 and is the founder of bespinian. Lena helps teams run fast, private LLMs on their own infrastructure with Keera (https://keera.ch) and ship faster on Kubernetes, and gives talks in English and German.
 
 Talk topics: private & local LLMs, digital sovereignty, Kubernetes, platform engineering, Go.
 
@@ -20,3 +20,4 @@ Speaking enquiries: via LinkedIn (https://www.linkedin.com/in/lena-fuhrimann/) o
 - [GitHub](https://github.com/cloudlena): Open source projects, e.g. s3manager
 - [LinkedIn](https://www.linkedin.com/in/lena-fuhrimann/)
 - [bespinian](https://bespinian.io): Lena's company
+- [Keera](https://keera.ch): Private LLM platform by bespinian
