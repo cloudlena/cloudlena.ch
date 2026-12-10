@@ -48,12 +48,26 @@ Template (fill in the placeholders, drop the poster `<span class="play">` if the
       <span class="sep">·</span>
       <span class="meta">META</span>
     </div>
-    <h3><a href="URL" target="_blank" rel="noopener noreferrer">TITLE</a><span class="arr" aria-hidden="true">↗</span></h3>
+    <h3>
+      <a href="URL" target="_blank" rel="noopener noreferrer">TITLE</a
+      ><span class="arr" aria-hidden="true">↗</span>
+    </h3>
     <div class="where">@ WHERE · CITY</div>
-    <div class="reveal"><div>
-      <p class="desc">DESC</p>
-      <div class="actions" aria-hidden="true"><a class="btn sm" href="URL" target="_blank" rel="noopener noreferrer" tabindex="-1">ACTION ↗</a></div>
-    </div></div>
+    <div class="reveal">
+      <div>
+        <p class="desc">DESC</p>
+        <div class="actions" aria-hidden="true">
+          <a
+            class="btn sm"
+            href="URL"
+            target="_blank"
+            rel="noopener noreferrer"
+            tabindex="-1"
+            >ACTION ↗</a
+          >
+        </div>
+      </div>
+    </div>
   </div>
 </article>
 ```
@@ -80,3 +94,7 @@ Whenever an entry is added, also add a matching `<item>` to `feed.xml` (see belo
 ## RSS feed
 
 `feed.xml` is a static RSS 2.0 file at the repo root, manually kept in sync with the entries in `index.html` — it is not auto-generated. Each `<item>` needs `title`, `link`, `guid isPermaLink="true"` (same as `link`), `pubDate` (RFC 822, first of the month per entry's `date`, e.g. `Mon, 01 Jun 2026 00:00:00 GMT`), `category` (by type: `talk` → `Conference talk` (used for every talk, incl. meetups and panels), `podcast` → `Podcast guest`, `post` → `Article`, `oss` → `Open source`), and `description` (the entry's `desc`, with `" (where · city)"` appended). New items go at the top, right after `<lastBuildDate>`, which should also be bumped to the new newest entry's date.
+
+## Instructions
+
+- Never add yourself as a commit author
